@@ -1,0 +1,610 @@
+{
+ "id": "w-2026-11-27",
+ "title": "Week of 27 November 2026",
+ "notes": "New: the story of Prophet Ayyub, alayhis salaam (the next Prophet in order without a story), 21 gems on patience, illness, healing, dua and visiting the sick, and 10 Jumu'ah quiz questions. Sources: the Qur'an (Surah an-Nisa 4:163, al-Anbiya 21:35 and 21:83-84, Sad 38:41-44) and Sahih al-Bukhari and Sahih Muslim. In this run abdurrahman.org's children's page loaded but has no Ayyub material, and its article search, quran.com and sunnah.com could not be reached, so the Arabic and the hadith numbers were written from the Qur'an and the two Sahihs as known, without a live cross-check: please check the ayat against your mushaf and the hadith numbers on sunnah.com. Please read carefully: the story stays with what the Qur'an says and leaves out the popular details (how long he was ill, what the illness was, his wife and the oath in 38:44), because those come from Isra'iliyyat or weaker reports. Slide 9 is the golden locusts hadith (Sahih al-Bukhari 279, 3391), worded gently as 'while Ayyub was washing'. Slide 5 quotes 38:41, where Ayyub mentions Shaytan touching him with tiredness and pain; you may want to explain it. Gem 16 mentions the Prophet's ﷺ fever, and gem 21 (black seed) includes the words 'except death'.",
+ "stories": [
+  {
+   "id": "st-ayyub",
+   "pid": "ayyub",
+   "title": "Prophet Ayyub and beautiful patience in illness",
+   "ar": "أَيُّوب عَلَيْهِ السَّلَام",
+   "sub": "Be patient when things are hard, and call on Allah, the Most Merciful",
+   "slides": [
+    {
+     "sc": {
+      "label": "A starry night sky over palm trees and sand hills",
+      "sky": [
+       "#0E1A2E",
+       "#1E3150"
+      ],
+      "stars": true,
+      "moon": true,
+      "palms": [
+       [
+        80,
+        0.9
+       ],
+       [
+        320,
+        1
+       ]
+      ],
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "Allah sent many Prophets to guide people. One of them was Prophet Ayyub, alayhis salaam. Allah tells us his name in the Qur'an, together with other Prophets.",
+     "ay": {
+      "ar": "وَعِيسَىٰ وَأَيُّوبَ وَيُونُسَ وَهَارُونَ وَسُلَيْمَانَ",
+      "en": "And (We sent revelation to) 'Isa, Ayyub, Yunus, Harun and Sulayman.",
+      "ref": "Surah an-Nisa 4:163"
+     }
+    },
+    {
+     "sc": {
+      "label": "Sun and a grey cloud in the same sky over green hills",
+      "sky": [
+       "#9FD0EE",
+       "#E6F4FB"
+      ],
+      "sun": [
+       90,
+       60,
+       20
+      ],
+      "cloud": [
+       280,
+       50,
+       1.1,
+       "#B7BCC8"
+      ],
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "In this life, Allah tests people. Sometimes He tests us with good things, and sometimes with hard things. Allah says:",
+     "ay": {
+      "ar": "وَنَبْلُوكُمْ بِالشَّرِّ وَالْخَيْرِ فِتْنَةً",
+      "en": "And We test you with hard things and good things, as a trial.",
+      "ref": "Surah al-Anbiya 21:35"
+     }
+    },
+    {
+     "sc": {
+      "label": "Grey clouds over quiet sand hills in the evening",
+      "sky": [
+       "#8C93A3",
+       "#D9C7B8"
+      ],
+      "cloud": [
+       120,
+       45,
+       1.1,
+       "#B7BCC8"
+      ],
+      "dunes": [
+       "#B9A78E",
+       "#A8957B",
+       "#97836A"
+      ]
+     },
+     "text": "Allah tested Ayyub, alayhis salaam, with a very hard test. Harm touched him, and he became very ill and tired. But Ayyub stayed patient. Allah says about him:",
+     "ay": {
+      "ar": "إِنَّا وَجَدْنَاهُ صَابِرًا",
+      "en": "Indeed, We found him patient.",
+      "ref": "Surah Sad 38:44"
+     }
+    },
+    {
+     "sc": {
+      "label": "A glowing lantern under a crescent moon at night",
+      "sky": [
+       "#1E2A4A",
+       "#3D4E7A"
+      ],
+      "stars": true,
+      "moon": [
+       320,
+       50,
+       16
+      ],
+      "lantern": [
+       200,
+       118
+      ],
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "Ayyub did not complain to people. He called out to his Lord, gently and politely. He said:",
+     "ay": {
+      "ar": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرَّاحِمِينَ",
+      "en": "Harm has touched me, and You are the Most Merciful of all who show mercy.",
+      "ref": "Surah al-Anbiya 21:83"
+     }
+    },
+    {
+     "sc": {
+      "label": "A bright star shining over dark sand hills",
+      "sky": [
+       "#0E1A2E",
+       "#1E3150"
+      ],
+      "stars": true,
+      "bigstar": [
+       300,
+       50
+      ],
+      "dunes": [
+       "#6E5A48",
+       "#5E4A38",
+       "#4E3A28"
+      ]
+     },
+     "text": "Ayyub also told Allah how tired and hurt he was. He knew that only Allah could take the harm away. He said:",
+     "ay": {
+      "ar": "أَنِّي مَسَّنِيَ الشَّيْطَانُ بِنُصْبٍ وَعَذَابٍ",
+      "en": "Shaytan has touched me with tiredness and pain.",
+      "ref": "Surah Sad 38:41"
+     }
+    },
+    {
+     "sc": {
+      "label": "A cool spring of water bubbling up between palm trees",
+      "sky": [
+       "#BFE3F2",
+       "#EAF6FB"
+      ],
+      "sun": [
+       320,
+       55,
+       18
+      ],
+      "water": true,
+      "palms": [
+       [
+        90,
+        1
+       ],
+       [
+        310,
+        0.9
+       ]
+      ],
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Allah answered his dua! Allah told him to strike the ground with his foot. Cool, fresh water came out, for him to wash with and to drink.",
+     "ay": {
+      "ar": "ارْكُضْ بِرِجْلِكَ هَٰذَا مُغْتَسَلٌ بَارِدٌ وَشَرَابٌ",
+      "en": "Strike the ground with your foot. Here is cool water to wash with, and to drink.",
+      "ref": "Surah Sad 38:42"
+     }
+    },
+    {
+     "sc": {
+      "label": "A bright sunrise over a green garden with flowers",
+      "sky": [
+       "#F7C9A8",
+       "#FDEBD9"
+      ],
+      "sun": [
+       200,
+       140,
+       26
+      ],
+      "garden": true,
+      "flowers": true,
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Allah took away all the harm from Ayyub, alayhis salaam. He became well and strong again.",
+     "ay": {
+      "ar": "فَاسْتَجَبْنَا لَهُ فَكَشَفْنَا مَا بِهِ مِنْ ضُرٍّ",
+      "en": "So We answered him, and We removed the harm that was on him.",
+      "ref": "Surah al-Anbiya 21:84"
+     }
+    },
+    {
+     "sc": {
+      "label": "A small town at dusk with warm lit windows",
+      "sky": [
+       "#C7A0B8",
+       "#F7C9A8"
+      ],
+      "town": {
+       "lit": true
+      },
+      "lantern": [
+       320,
+       150
+      ],
+      "dunes": [
+       "#C9A07E",
+       "#B98F6D",
+       "#A87E5C"
+      ]
+     },
+     "text": "Allah gave Ayyub his family back, and as many again with them. It was a mercy from Allah, and a lesson for people who think.",
+     "ay": {
+      "ar": "وَوَهَبْنَا لَهُ أَهْلَهُ وَمِثْلَهُمْ مَعَهُمْ رَحْمَةً مِنَّا وَذِكْرَىٰ لِأُولِي الْأَلْبَابِ",
+      "en": "And We gave him back his family and as many again with them, as a mercy from Us and a reminder for people of understanding.",
+      "ref": "Surah Sad 38:43"
+     }
+    },
+    {
+     "sc": {
+      "label": "Golden sunlight glowing over sand hills",
+      "sky": [
+       "#F8C77E",
+       "#FDEBD9"
+      ],
+      "sun": [
+       320,
+       60,
+       22
+      ],
+      "sunC": "#F5B841",
+      "glow": [
+       200,
+       90
+      ],
+      "dunes": [
+       "#E4B57B",
+       "#D8A464",
+       "#C99252"
+      ]
+     },
+     "text": "The Prophet ﷺ told us: one day, while Ayyub was washing, Allah made golden locusts fall on him, and he gathered them up. Allah asked: Have I not made you rich enough? Ayyub said: Yes, by Your might! But I can never have enough of Your blessings. (Sahih al-Bukhari 279, 3391)"
+    },
+    {
+     "sc": {
+      "label": "Tall mountains with a soft light above them",
+      "sky": [
+       "#9FD0EE",
+       "#E6F4FB"
+      ],
+      "glow": [
+       200,
+       70
+      ],
+      "mountains": {},
+      "dunes": [
+       "#C9A07E",
+       "#B98F6D",
+       "#A87E5C"
+      ]
+     },
+     "text": "Allah praised Ayyub, alayhis salaam, with beautiful words. Allah called him an excellent servant, who always kept turning back to Allah.",
+     "ay": {
+      "ar": "نِعْمَ الْعَبْدُ إِنَّهُ أَوَّابٌ",
+      "en": "What an excellent servant! He always turned back to Allah.",
+      "ref": "Surah Sad 38:44"
+     }
+    },
+    {
+     "sc": {
+      "label": "A glowing lantern beside an open Qur'an",
+      "sky": [
+       "#1E2A4A",
+       "#3D4E7A"
+      ],
+      "stars": true,
+      "lantern": [
+       90,
+       104
+      ],
+      "book": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "What do we learn? When we are ill or something is hard, be patient like Ayyub. Tell Allah about it and make dua, because He is the Most Merciful. And when Allah makes things easy again, keep thanking Him and asking for more of His blessings."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Prophet Ayyub do when he became very ill?",
+     "o": [
+      "He was patient and made dua to Allah",
+      "He complained to everyone",
+      "He stopped worshipping Allah"
+     ],
+     "why": "Allah says: Indeed, We found him patient (Surah Sad 38:44)."
+    },
+    {
+     "q": "What did Ayyub call Allah in his dua?",
+     "o": [
+      "The Most Merciful of all who show mercy",
+      "The strongest king",
+      "The richest man"
+     ],
+     "why": "He said: Harm has touched me, and You are the Most Merciful of all who show mercy (Surah al-Anbiya 21:83)."
+    },
+    {
+     "q": "What came out when Ayyub struck the ground with his foot?",
+     "o": [
+      "Cool water to wash with and drink",
+      "A big tree",
+      "A pile of stones"
+     ],
+     "why": "Allah said: Here is cool water to wash with, and to drink (Surah Sad 38:42)."
+    },
+    {
+     "q": "What did Allah call Ayyub?",
+     "o": [
+      "An excellent servant",
+      "A lazy servant",
+      "A king"
+     ],
+     "why": "Allah said: What an excellent servant! He always turned back to Allah (Surah Sad 38:44)."
+    }
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "id": "w-2026-11-27-g1",
+   "kind": "Ayah",
+   "pic": "🎁",
+   "text": "Allah says: Give good news to the patient.",
+   "src": "Surah al-Baqarah 2:155",
+   "ar": "وَبَشِّرِ الصَّابِرِينَ"
+  },
+  {
+   "id": "w-2026-11-27-g2",
+   "kind": "Ayah",
+   "pic": "💖",
+   "text": "Allah loves the people who are patient.",
+   "src": "Surah Al 'Imran 3:146",
+   "ar": "وَاللَّهُ يُحِبُّ الصَّابِرِينَ"
+  },
+  {
+   "id": "w-2026-11-27-g3",
+   "kind": "Ayah",
+   "pic": "🏔️",
+   "text": "O you who believe, be patient, and keep on being patient.",
+   "src": "Surah Al 'Imran 3:200",
+   "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا"
+  },
+  {
+   "id": "w-2026-11-27-g4",
+   "kind": "Ayah",
+   "pic": "🌱",
+   "text": "Be patient. You can only be patient with Allah's help, so ask Him for it.",
+   "src": "Surah an-Nahl 16:127",
+   "ar": "وَاصْبِرْ وَمَا صَبْرُكَ إِلَّا بِاللَّهِ"
+  },
+  {
+   "id": "w-2026-11-27-g5",
+   "kind": "Ayah",
+   "pic": "📖",
+   "text": "Allah sends down the Qur'an as a healing and a mercy for the believers.",
+   "src": "Surah al-Isra 17:82",
+   "ar": "وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِلْمُؤْمِنِينَ"
+  },
+  {
+   "id": "w-2026-11-27-g6",
+   "kind": "Ayah",
+   "pic": "🧭",
+   "text": "Nothing hard happens to us except by Allah's permission. Whoever believes in Allah, Allah guides his heart.",
+   "src": "Surah at-Taghabun 64:11",
+   "ar": "مَا أَصَابَ مِنْ مُصِيبَةٍ إِلَّا بِإِذْنِ اللَّهِ"
+  },
+  {
+   "id": "w-2026-11-27-g7",
+   "kind": "Hadith",
+   "pic": "⏰",
+   "text": "The Prophet ﷺ said: Your dua is answered as long as you are not in a hurry and say: I made dua, but it was not answered. So keep asking!",
+   "src": "Sahih al-Bukhari 6340, Sahih Muslim 2735"
+  },
+  {
+   "id": "w-2026-11-27-g8",
+   "kind": "Hadith",
+   "pic": "🌿",
+   "text": "The Prophet ﷺ said: Allah has not sent down any illness without also sending down a cure for it.",
+   "src": "Sahih al-Bukhari 5678",
+   "ar": "مَا أَنْزَلَ اللَّهُ دَاءً إِلَّا أَنْزَلَ لَهُ شِفَاءً"
+  },
+  {
+   "id": "w-2026-11-27-g9",
+   "kind": "Hadith",
+   "pic": "💧",
+   "text": "When someone was ill, the Prophet ﷺ would make dua: O Allah, Lord of the people, take away the harm and heal. You are the Healer. There is no healing except Your healing.",
+   "src": "Sahih al-Bukhari 5743, Sahih Muslim 2191"
+  },
+  {
+   "id": "w-2026-11-27-g10",
+   "kind": "Hadith",
+   "pic": "🩹",
+   "text": "The Prophet ﷺ taught: when something hurts, put your hand on it and say Bismillah three times. Then say seven times: I seek refuge in Allah and His power from the harm I feel and worry about.",
+   "src": "Sahih Muslim 2202"
+  },
+  {
+   "id": "w-2026-11-27-g11",
+   "kind": "Hadith",
+   "pic": "⭐",
+   "text": "The Prophet ﷺ said: When a person is ill or travelling, Allah still writes the reward of the good deeds he used to do when he was well.",
+   "src": "Sahih al-Bukhari 2996"
+  },
+  {
+   "id": "w-2026-11-27-g12",
+   "kind": "Hadith",
+   "pic": "🏡",
+   "text": "The Prophet ﷺ said: Whoever visits a sick Muslim is in the fruit garden of Paradise until he comes back.",
+   "src": "Sahih Muslim 2568"
+  },
+  {
+   "id": "w-2026-11-27-g13",
+   "kind": "Hadith",
+   "pic": "🎀",
+   "text": "The Prophet ﷺ said a Muslim has five rights over another Muslim. One of them is to visit him when he is ill.",
+   "src": "Sahih al-Bukhari 1240, Sahih Muslim 2162"
+  },
+  {
+   "id": "w-2026-11-27-g14",
+   "kind": "Prophets",
+   "pic": "🌙",
+   "text": "Prophet Ibrahim, alayhis salaam, said: And when I am ill, it is Allah who heals me.",
+   "src": "Surah ash-Shu'ara 26:80",
+   "ar": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ"
+  },
+  {
+   "id": "w-2026-11-27-g15",
+   "kind": "Prophets",
+   "pic": "⛰️",
+   "text": "Allah told Prophet Muhammad ﷺ: Be patient, just as the strongest Messengers were patient.",
+   "src": "Surah al-Ahqaf 46:35",
+   "ar": "فَاصْبِرْ كَمَا صَبَرَ أُولُو الْعَزْمِ مِنَ الرُّسُلِ"
+  },
+  {
+   "id": "w-2026-11-27-g16",
+   "kind": "Prophets",
+   "pic": "🌡️",
+   "text": "Prophet Muhammad ﷺ once had a very strong fever, stronger than other people's. He was patient, and he taught that Allah wipes away sins when a Muslim is ill.",
+   "src": "Sahih al-Bukhari 5648, Sahih Muslim 2571"
+  },
+  {
+   "id": "w-2026-11-27-g17",
+   "kind": "Prophets",
+   "pic": "🕊️",
+   "text": "Prophet Muhammad ﷺ visited a sick boy who used to help him. He gently invited him to Islam, and the boy became Muslim.",
+   "src": "Sahih al-Bukhari 1356"
+  },
+  {
+   "id": "w-2026-11-27-g18",
+   "kind": "Did you know?",
+   "pic": "📜",
+   "text": "Prophet Ayyub's name comes four times in the Qur'an!",
+   "src": "Surah an-Nisa 4:163, Surah al-An'am 6:84, Surah al-Anbiya 21:83, Surah Sad 38:41"
+  },
+  {
+   "id": "w-2026-11-27-g19",
+   "kind": "Did you know?",
+   "pic": "📚",
+   "text": "The story of Prophet Ayyub is told in two surahs: Surah al-Anbiya and Surah Sad.",
+   "src": "Surah al-Anbiya 21:83-84, Surah Sad 38:41-44"
+  },
+  {
+   "id": "w-2026-11-27-g20",
+   "kind": "Did you know?",
+   "pic": "🔁",
+   "text": "Awwab means someone who keeps turning back to Allah. In Surah Sad, Allah uses this word for three Prophets: Dawud, Sulayman and Ayyub.",
+   "src": "Surah Sad 38:17, 38:30, 38:44",
+   "ar": "إِنَّهُ أَوَّابٌ"
+  },
+  {
+   "id": "w-2026-11-27-g21",
+   "kind": "Did you know?",
+   "pic": "🌾",
+   "text": "The Prophet ﷺ said that black seed is a cure for every illness, except death.",
+   "src": "Sahih al-Bukhari 5688, Sahih Muslim 2215"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which Prophet was very ill and stayed patient?",
+   "o": [
+    "Prophet Ayyub",
+    "Prophet Nuh",
+    "Prophet Lut"
+   ],
+   "why": "Allah tested Ayyub with harm and illness, and said: We found him patient (Surah Sad 38:44)."
+  },
+  {
+   "q": "What did Allah give back to Ayyub?",
+   "o": [
+    "His family, and as many again with them",
+    "A big ship",
+    "A golden palace"
+   ],
+   "why": "Allah gave him back his family and as many again with them, as a mercy (Surah Sad 38:43)."
+  },
+  {
+   "q": "What fell on Ayyub while he was washing?",
+   "o": [
+    "Golden locusts",
+    "Snow",
+    "Big rocks"
+   ],
+   "why": "The Prophet ﷺ told us that golden locusts fell on him, and he gathered them (Sahih al-Bukhari 3391)."
+  },
+  {
+   "q": "What does the word Awwab mean?",
+   "o": [
+    "Someone who keeps turning back to Allah",
+    "Someone who sleeps a lot",
+    "Someone who is very rich"
+   ],
+   "why": "Allah called Ayyub, Dawud and Sulayman Awwab in Surah Sad."
+  },
+  {
+   "q": "Who does Allah love, as He says in the Qur'an?",
+   "o": [
+    "The patient",
+    "The impatient",
+    "The ones who complain"
+   ],
+   "why": "Allah says: And Allah loves the patient (Surah Al 'Imran 3:146)."
+  },
+  {
+   "q": "When is our dua answered?",
+   "o": [
+    "As long as we are not in a hurry and keep asking",
+    "Only if we shout it",
+    "Only once a year"
+   ],
+   "why": "The Prophet ﷺ said dua is answered as long as we do not rush and say: it was not answered (Sahih al-Bukhari 6340)."
+  },
+  {
+   "q": "Where is the person who visits a sick Muslim?",
+   "o": [
+    "In the fruit garden of Paradise",
+    "On a ship",
+    "In a cave"
+   ],
+   "why": "The Prophet ﷺ said he is in the fruit garden of Paradise until he comes back (Sahih Muslim 2568)."
+  },
+  {
+   "q": "Who did Prophet Ibrahim say heals him when he is ill?",
+   "o": [
+    "Allah",
+    "The stars",
+    "His idols"
+   ],
+   "why": "He said: And when I am ill, it is Allah who heals me (Surah ash-Shu'ara 26:80)."
+  },
+  {
+   "q": "What should we say three times when something hurts?",
+   "o": [
+    "Bismillah",
+    "Goodbye",
+    "Hurry up"
+   ],
+   "why": "The Prophet ﷺ taught us to put our hand on the pain and say Bismillah three times (Sahih Muslim 2202)."
+  },
+  {
+   "q": "Has Allah sent down an illness without a cure?",
+   "o": [
+    "No, He sent a cure for every illness",
+    "Yes, for most illnesses",
+    "Only for small illnesses"
+   ],
+   "why": "The Prophet ﷺ said: Allah has not sent down any illness without sending down a cure for it (Sahih al-Bukhari 5678)."
+  }
+ ]
+}
