@@ -25,8 +25,8 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>window.LL_FB={apiKey:"AIzaSyAIZ4JyxxZPBcPD5OHjQ-hpofP-KJwHtzE",authDomain:"little-lantern-b8a7b.firebaseapp.com",projectId:"little-lantern-b8a7b",storageBucket:"little-lantern-b8a7b.firebasestorage.app",messagingSenderId:"598122924180",appId:"1:598122924180:web:2bf132131983ea04d74c81"};window.LL_NTFY="little-lantern-17b8f6b09be7";</script>
-<meta name="ll-build" content="202611301241">
-<script>window.LL_BUILD="202611301241";(function(){var busy=0;function chk(){if(busy||document.hidden)return;busy=1;fetch("./?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="ll-build" content="(\d+)"/);if(m&&m[1]!==window.LL_BUILD&&!/play|duel/.test((typeof ui!=="undefined"&&ui.screen)||""))location.reload()}).catch(function(){}).then(function(){busy=0})}document.addEventListener("visibilitychange",chk);setInterval(chk,300000);setTimeout(chk,4000)})();</script>
+<meta name="ll-build" content="202611301300">
+<script>window.LL_BUILD="202611301300";(function(){var busy=0;function chk(){if(busy||document.hidden)return;busy=1;fetch("./?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="ll-build" content="(\d+)"/);if(m&&m[1]!==window.LL_BUILD&&!/play|duel/.test((typeof ui!=="undefined"&&ui.screen)||""))location.reload()}).catch(function(){}).then(function(){busy=0})}document.addEventListener("visibilitychange",chk);setInterval(chk,300000);setTimeout(chk,4000)})();</script>
 </head>
 <body>
 <title>Little Lantern</title>
@@ -855,7 +855,13 @@ const LSND={'ا':'','ب':'b','ت':'t','ث':'th','ج':'j','ح':'ḥ','خ':'kh','�
 const syl=(x,h)=>x==='ا'?['أَ','إِ','أُ'][h]:x+HARAKAT[h][0];
 const snd=(x,h)=>LSND[x]+HARAKAT[h][2];
 const plain=t=>String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[ʿ']/g,'');
-function sayAr(ar,en){try{speechSynthesis.cancel()}catch(e){}stopAudio();if(arVoice&&ar){speak(ar)}else if(en)sayEn(plain(en),true)}
+const VHINT={a:'"a" as in apple',i:'"i" as in pin, never "eye"',u:'"u" as in put',aa:'"aa" as in car',ee:'"ee" as in see',oo:'"oo" as in moon',an:'"an" as in fan',in:'"in" as in pin',un:'"un", like "oon" said short'};
+const VSPK={a:'ah',i:'ih',u:'oo',aa:'aah',ee:'ee',oo:'ooh',an:'ahn',in:'in',un:'oon'};
+const SYLRE=/^(sh|th|kh|gh|dh|[bcdfghjklmnpqrstvwxyz])?(aa|ee|oo|an|in|un|a|i|u)$/;
+function vhint(t){const m=plain(t).toLowerCase().match(SYLRE);return m?VHINT[m[2]]:''}
+function spk(t){const x=plain(t).toLowerCase(),m=x.match(SYLRE);return m?(m[1]||'')+VSPK[m[2]]:plain(t)}
+let arWarned=false;
+function sayAr(ar,en){try{speechSynthesis.cancel()}catch(e){}stopAudio();if(arVoice&&ar){speak(ar)}else if(en){sayEn(spk(en),true);if(!arWarned&&!arVoice){arWarned=true;toast('For true Arabic sounds, add an Arabic voice in the phone settings: Text-to-speech.')}}}
 /* Costumes: [word, index of the letter, how to say it, meaning]. Start, middle, end. The six shy letters have alone and joined only. */
 const COST={
  'ا':[['أسد',0,'asad','lion'],['باب',1,'baab','door']],
@@ -1775,7 +1781,7 @@ function autoRead(force){
   if(ui.screen==='play'&&ui.L){const L=ui.L,s=L.steps[L.i],st=L.st||{};if(!s)return;key=L.id+'|'+L.i;
     if(s.t==='say'||s.t==='key'||s.t==='daddy')txt=s.text;
     else if(s.t==='story'){const sl=s.slides[st.k],lg=kidLang(),sel=narSel(L.id,lg);key+='|'+st.k;if(sel==='none')return;if(narHasPage(L.id,st.k,lg,sel)){if(force||key!==lastSpoken){lastSpoken=key;setTimeout(()=>narPlay(L.id,st.k,lg,sel,true),250)}return}if(!force&&!readOn())return;txt=sl?sl.text+(sl.ay?' '+sl.ay.en:''):''}
-    else if(s.t==='quiz'){const q=s.qs[st.q];key+='|q'+st.q+(st.ans!=null?'a':'');if(q)txt=st.ans!=null?(st.ans===q.o[0]?'Yes! ':'Not quite. ')+(q.why||''):q.q+' Is it: '+(st.order&&st.order[st.q]||q.o).join(', or ')+'?'}
+    else if(s.t==='quiz'){const q=s.qs[st.q];key+='|q'+st.q+(st.ans!=null?'a':'');if(q)txt=st.ans!=null?(st.ans===q.o[0]?'Yes! ':'Not quite. ')+(q.why||''):q.q+' Is it: '+(st.order&&st.order[st.q]||q.o).map(spk).join(', or ')+'?'}
     else if(s.t==='tap'||s.t==='stack'||s.t==='match'||s.t==='sort'||s.t==='road'||s.t==='forms'||s.t==='build'||s.t==='signs'||s.t==='qread')txt=s.prompt;
     else if(s.t==='hayah')txt='Ayah '+s.a+'. Listen, and say it after the reciter. '+s.en}
   else if(ui.screen==='flash'&&ui.F&&ui.F.q[ui.F.i]){const c=ui.F.q[ui.F.i];key='f'+ui.F.i+ui.F.flip;txt=ui.F.flip?'The answer is: '+c.a:c.q}
@@ -1978,7 +1984,7 @@ function roadStep(s,st){
   let info;
   if(!o)info=`<p class="say">${esc(s.prompt)}</p>${s.note?`<p class="small muted">${esc(s.note)}</p>`:''}<div class="bigar">${s.word||s.car}</div><p class="small muted" style="text-align:center">Arabic goes from right to left, so the car drives that way too. Tap Push!</p>`;
   else if(s.word)info=`<div class="bigar rword">${hlWord(s.word,o.a,o.b)}</div><p class="rsnd">${o.mean?'':'says '}<b>${esc(o.snd)}</b></p>${o.mean?`<p class="fb ok" style="text-align:center">It means: ${esc(o.mean)}</p>`:''}`;
-  else info=`<div class="bigar">${o.eq}</div><p class="rsnd">says <b>${esc(o.snd)}</b></p><p class="small muted" style="text-align:center">${esc(o.why)}</p>`;
+  else info=`<div class="bigar">${o.eq}</div><p class="rsnd">says <b>${esc(o.snd)}</b></p>${vhint(o.snd)?`<p class="small" style="text-align:center;margin:0"><b>${esc(vhint(o.snd))}</b></p>`:''}<p class="small muted" style="text-align:center">${esc(o.why)}</p>`;
   return `<div class="rroad"><div class="rlane"></div>${signs}<div class="rgar" style="right:${roadPos(0,n)}%">🚦</div>
    <div class="rcar" style="right:${from}%" data-to="${to}">${label?`<span class="rbadge">${label}</span>`:''}<img src="img/brio-side.png" alt="A little car carrying the letter"></div></div>
    <div class="card stage rinfo">${info}<div class="row" style="justify-content:center">${o?'<button class="btn ghost sm" data-act="hear">🔊 Hear it</button>':''}${fin?'<span class="chip rose">🏁 You made it! Tap Next</span>':`<button class="btn gold" data-act="push">${p?'Push to the next stop ⬅':'Push the car ⬅'}</button>`}</div></div>`;
