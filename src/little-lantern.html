@@ -610,6 +610,47 @@ th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--mu
 .rope::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--gold);border:3px solid var(--surface)}
 @media (max-width:420px){h1{font-size:1.75rem}.say{font-size:1.18rem}.pad{grid-template-columns:repeat(3,64px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.w-rd{background:var(--sky);color:var(--ink)}
+.rland{display:flex;flex-direction:column;gap:10px;position:relative;padding-left:34px}
+.rland::before{content:'';position:absolute;left:10px;top:8px;bottom:8px;width:16px;border-radius:8px;background:repeating-linear-gradient(to bottom,#F4EFE4 0 10px,transparent 10px 20px) center/2px 100% no-repeat,#6F6E78}
+.rstop{position:relative;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:18px;background:var(--surface);border:2px solid var(--line);font:inherit;color:var(--ink);text-align:left;cursor:pointer}
+.rstop .tx{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.rstop.off{opacity:.6;cursor:default}
+.rstop.cur{border-color:var(--gold);background:var(--gold-soft)}
+.rstop.rfin{cursor:default;border-style:dashed}
+.rdot{position:absolute;left:-34px;top:50%;margin-top:-18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:3px solid var(--gold);font-size:1rem;font-weight:800}
+.rstop.done .rdot{background:var(--green);color:#fff;border-color:var(--green)}
+.rstop.cur .rdot{width:58px;left:-46px;border:0;background:transparent;border-radius:0}.rdot img{width:58px;height:auto}
+.rar{font-size:1.25rem;color:var(--green);max-width:42%;text-align:right;line-height:1.7}
+.rroad{position:relative;height:172px;border-radius:20px;overflow:hidden;background:linear-gradient(var(--sky) 0 62%,#CBB892 62%)}
+.rlane{position:absolute;left:0;right:0;top:112px;height:36px;background:#6F6E78}
+.rlane::after{content:'';position:absolute;left:0;right:0;top:17px;height:2px;background:repeating-linear-gradient(to right,#F4EFE4 0 12px,transparent 12px 24px)}
+.rsig{position:absolute;top:6px;transform:translateX(50%);display:flex;flex-direction:column;align-items:center;width:70px}
+.rsg{display:grid;place-items:center;min-width:46px;height:46px;padding:0 6px;border-radius:12px;background:var(--surface);border:2px solid var(--gold);font-size:1.7rem;line-height:1;color:var(--green)}
+.rsig.on .rsg{background:var(--gold-soft)}
+.rsig small{font-size:.66rem;font-weight:800;color:var(--muted);white-space:nowrap}
+.rgar{position:absolute;top:120px;transform:translateX(50%);font-size:1.1rem;opacity:.8}
+.rcar{position:absolute;top:70px;transform:translateX(50%);transition:right .75s cubic-bezier(.45,.05,.3,1);display:flex;flex-direction:column;align-items:center;z-index:2}
+.rcar img{width:78px;height:auto;display:block}
+.rbadge{font-family:var(--f-ar);font-size:1.6rem;line-height:1.25;background:#fff;color:#1F5C4A;border:2px solid #1F5C4A;border-radius:12px;padding:0 8px;margin-bottom:-6px;min-width:42px;text-align:center;direction:rtl;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.rinfo .bigar{font-size:3.2rem}
+.rsnd{font:700 1.7rem var(--f-display);text-align:center;margin:0;color:var(--rose)}
+.hl{color:var(--gold)}
+.costs{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;direction:rtl}
+.cost{direction:ltr;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 8px;border-radius:18px;background:var(--surface);border:2px solid var(--line);font:inherit;color:var(--ink);cursor:pointer}
+.cost.open{border-color:var(--green);background:var(--green-soft)}
+.cost .ck{font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--rose);font-size:.72rem}
+.cg{font-family:var(--f-ar);font-size:3rem;line-height:1.5;color:var(--green);direction:rtl}
+.cw{font-family:var(--f-ar);font-size:2rem;line-height:1.6;direction:rtl}
+.bslot{min-height:96px;font-family:var(--f-ar);font-size:3.2rem;line-height:1.5;text-align:center;direction:rtl;color:var(--green);border:3px dashed var(--line);border-radius:18px;padding:6px 12px}
+.bslot.ok{border-style:solid;border-color:var(--green);background:var(--green-soft)}
+.bcur{color:var(--gold);animation:llblink 1s steps(1) infinite}
+@keyframes llblink{50%{opacity:0}}
+.btiles{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;direction:rtl}
+.btile{min-width:66px;min-height:66px;padding:2px 10px 6px;border-radius:16px;background:var(--surface);border:2px solid var(--line);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font:inherit}
+.btile span{font-family:var(--f-ar);font-size:2.2rem;line-height:1.35}
+.btile small{font-size:.62rem;font-weight:700;color:var(--muted)}
+.btile.used{opacity:.25}
 </style>
 
 <div id="app" aria-live="polite"></div>
@@ -760,6 +801,113 @@ const LETTERS=[['ا','Alif','ألف','a'],['ب','Baa','باء','b'],['ت','Taa',
 const LV=[];
 for(let i=0;i<7;i++){const set=LETTERS.slice(i*4,i*4+4);
   LV.push({id:'ar'+(i+1),world:'ar',title:'Letters '+set.map(x=>x[0]).join(' '),ar:set.map(x=>x[0]).join(' '),sub:set.map(x=>x[1]).join(', '),set,auto:true,gen:true});}
+
+/* ===================== READING ROAD: letter cars, vowel stops, letter costumes, real words ===================== */
+const NJ='اأإآدذرزوؤةء';
+const isMark=c=>/[ً-ْٰ]/.test(c);
+function hlWord(w,a,b){
+  let p=a-1;while(p>=0&&isMark(w[p]))p--;
+  let e=b-1;while(e>=a&&isMark(w[e]))e--;
+  const prevJ=p>=0&&!NJ.includes(w[p]),nextJ=b<w.length&&e>=a&&!NJ.includes(w[e]),Z='‍';
+  return `${w.slice(0,a)}${prevJ?Z:''}<span class="hl">${prevJ?Z:''}${w.slice(a,b)}${nextJ?Z:''}</span>${nextJ?Z:''}${w.slice(b)}`;
+}
+const HARAKAT=[['َ','Fatha','a','a little line on top'],['ِ','Kasra','i','a little line underneath'],['ُ','Damma','u','a little curl on top, like a tiny waaw']];
+const LSND={'ا':'','ب':'b','ت':'t','ث':'th','ج':'j','ح':'ḥ','خ':'kh','د':'d','ذ':'dh','ر':'r','ز':'z','س':'s','ش':'sh','ص':'ṣ','ض':'ḍ','ط':'ṭ','ظ':'ẓ','ع':'ʿ','غ':'gh','ف':'f','ق':'q','ك':'k','ل':'l','م':'m','ن':'n','ه':'h','و':'w','ي':'y'};
+const syl=(x,h)=>x==='ا'?['أَ','إِ','أُ'][h]:x+HARAKAT[h][0];
+const snd=(x,h)=>LSND[x]+HARAKAT[h][2];
+const plain=t=>String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[ʿ']/g,'');
+function sayAr(ar,en){try{speechSynthesis.cancel()}catch(e){}stopAudio();if(arVoice&&ar){speak(ar)}else if(en)sayEn(plain(en),true)}
+/* Costumes: [word, index of the letter, how to say it, meaning]. Start, middle, end. The six shy letters have alone and joined only. */
+const COST={
+ 'ا':[['أسد',0,'asad','lion'],['باب',1,'baab','door']],
+ 'ب':[['بيت',0,'bayt','house'],['صبر',1,'sabr','patience'],['قلب',2,'qalb','heart']],
+ 'ت':[['تمر',0,'tamr','dates'],['كتب',1,'kutub','books'],['بيت',2,'bayt','house']],
+ 'ث':[['ثلج',0,'thalj','snow'],['مثل',1,'mithl','like'],['حديث',3,'hadeeth','hadith']],
+ 'ج':[['جمل',0,'jamal','camel'],['نجم',1,'najm','star'],['ثلج',2,'thalj','snow']],
+ 'ح':[['حليب',0,'haleeb','milk'],['نحل',1,'nahl','bees'],['ملح',2,'milh','salt']],
+ 'خ':[['خبز',0,'khubz','bread'],['نخل',1,'nakhl','palm trees'],['بطيخ',3,'battikh','watermelon']],
+ 'د':[['دب',0,'dubb','bear'],['مسجد',3,'masjid','masjid']],
+ 'ذ':[['ذرة',0,'dhurah','corn'],['هذا',1,'haadhaa','this']],
+ 'ر':[['ريشة',0,'reeshah','feather'],['قمر',2,'qamar','moon']],
+ 'ز':[['زيتون',0,'zaytoon','olives'],['خبز',2,'khubz','bread']],
+ 'س':[['سمك',0,'samak','fish'],['مسجد',1,'masjid','masjid'],['شمس',2,'shams','sun']],
+ 'ش':[['شمس',0,'shams','sun'],['عشب',1,"'ushb",'grass'],['عش',1,"'ush",'nest']],
+ 'ص':[['صندوق',0,'sundooq','box'],['بصل',1,'basal','onion'],['قفص',2,'qafas','cage']],
+ 'ض':[['ضوء',0,"daw'",'light'],['رمضان',2,'Ramadan','Ramadan'],['بيض',2,'bayd','eggs']],
+ 'ط':[['طير',0,'tayr','birds'],['بطة',1,'battah','duck'],['قط',1,'qitt','cat']],
+ 'ظ':[['ظرف',0,'zarf','envelope'],['نظيف',1,'nazeef','clean'],['حفظ',2,'hifz','learning by heart']],
+ 'ع':[['عنب',0,"'inab",'grapes'],['نعم',1,"na'am",'yes'],['شمع',2,"sham'",'candles']],
+ 'غ':[['غيمة',0,'ghaymah','cloud'],['صغير',1,'sagheer','small'],['صمغ',2,'samgh','glue']],
+ 'ف':[['فيل',0,'feel','elephant'],['قفل',1,'qufl','lock'],['صيف',2,'sayf','summer']],
+ 'ق':[['قمر',0,'qamar','moon'],['بقرة',1,'baqarah','cow'],['طريق',3,'tareeq','road']],
+ 'ك':[['كتاب',0,'kitaab','book'],['سكر',1,'sukkar','sugar'],['سمك',2,'samak','fish']],
+ 'ل':[['ليمون',0,'laymoon','lemon'],['قلم',1,'qalam','pen'],['جمل',2,'jamal','camel']],
+ 'م':[['موز',0,'mawz','bananas'],['شمس',1,'shams','sun'],['قلم',2,'qalam','pen']],
+ 'ن':[['نجم',0,'najm','star'],['جنة',1,'jannah','Paradise'],['لبن',2,'laban','milk']],
+ 'ه':[['هدية',0,'hadiyyah','gift'],['نهر',1,'nahr','river'],['فقه',2,'fiqh','understanding the deen']],
+ 'و':[['وردة',0,'wardah','rose'],['نور',1,'noor','light']],
+ 'ي':[['يوم',0,'yawm','day'],['بيت',1,'bayt','house'],['نبي',2,'nabiyy','Prophet']]
+};
+function costumes(x){const T='ـ',c=COST[x];
+  if(c.length===2)return [{k:'Alone',g:x,w:c[0]},{k:'End',g:T+x,w:c[1]}];
+  return [{k:'Alone',g:x,w:null},{k:'Start',g:x+T,w:c[0]},{k:'Middle',g:T+x+T,w:c[1]},{k:'End',g:T+x,w:c[2]}];}
+const RWORDS=[
+ {title:'Fatha words',sub:'Every letter has a fatha',w:[['كَتَبَ',['كَ','تَ','بَ'],'ka-ta-ba','kataba','he wrote'],['فَتَحَ',['فَ','تَ','حَ'],'fa-ta-ḥa','fataḥa','he opened'],['جَلَسَ',['جَ','لَ','سَ'],'ja-la-sa','jalasa','he sat down'],['ذَهَبَ',['ذَ','هَ','بَ'],'dha-ha-ba','dhahaba','he went']]},
+ {title:'Mixed vowels',sub:'Fatha, kasra and damma together',w:[['سَمِعَ',['سَ','مِ','عَ'],'sa-mi-ʿa','samiʿa','he heard'],['شَرِبَ',['شَ','رِ','بَ'],'sha-ri-ba','shariba','he drank'],['فَرِحَ',['فَ','رِ','حَ'],'fa-ri-ḥa','fariḥa','he was happy'],['كَبُرَ',['كَ','بُ','رَ'],'ka-bu-ra','kabura','he grew big']]},
+ {title:'Words of thanks',sub:'Words about Allah and good manners',w:[['خَلَقَ',['خَ','لَ','قَ'],'kha-la-qa','khalaqa','He created (Allah created everything)'],['رَزَقَ',['رَ','زَ','قَ'],'ra-za-qa','razaqa','He gave us what we need (Allah provides)'],['صَدَقَ',['صَ','دَ','قَ'],'ṣa-da-qa','ṣadaqa','he told the truth'],['شَكَرَ',['شَ','كَ','رَ'],'sha-ka-ra','shakara','he thanked']]}
+];
+function arNameOf(k){const K=S.kids[k]||{};if(K.arName)return K.arName;if(/^ina+ya+h?$/i.test((K.name||'').trim()))return 'عناية';return ''}
+const LNAME=Object.fromEntries(LETTERS.map(x=>[x[0],x[1]]));Object.assign(LNAME,{'ة':'Taa marbuta','أ':'Alif with hamza','إ':'Alif with hamza','آ':'Alif madda','ى':'Alif maqsura','ء':'Hamza','ؤ':'Waaw with hamza','ئ':'Yaa with hamza'});
+function vowelSteps(set,i){
+  const steps=[{t:'say',text:i===0?`Welcome to the Reading Road, {name}! Every letter is a little car. Push it along the road. At each stop it picks up a vowel sign, and the letter starts to talk!`:`More letter cars, {name}! Push each one along the road and read the sound at every stop.`}];
+  if(i===0)steps.push({t:'key',text:'Fatha is a little line on top: it says "a". Kasra is a little line underneath: it says "i". Damma is a little curl on top: it says "u".'});
+  set.forEach(x=>steps.push({t:'road',prompt:`Push the ${x[1]} car along the road.`,car:x[0],name:x[1],note:x[0]==='ا'?'Alif needs a little helper called hamza ( ء ) to carry its vowel.':'',
+    stops:HARAKAT.map((h,j)=>({sign:'◌'+h[0],name:h[1],car:syl(x[0],j),eq:`${x[0]==='ا'?'أ':x[0]} + ◌${h[0]} = ${syl(x[0],j)}`,snd:snd(x[0],j),ar:syl(x[0],j),why:`${h[1]} is ${h[3]}.`}))}));
+  const qs=[];
+  set.forEach(x=>{const a=Math.floor(Math.random()*3),b=(a+1+Math.floor(Math.random()*2))%3;
+    qs.push({q:'What does this letter car say?',big:syl(x[0],a),o:[snd(x[0],a),...[0,1,2].filter(j=>j!==a).map(j=>snd(x[0],j))],why:`${syl(x[0],a)} says ${snd(x[0],a)}: ${x[1]} with ${HARAKAT[a][1]}.`});
+    const other=set.filter(y=>y!==x)[Math.floor(Math.random()*3)]||LETTERS[1];
+    qs.push({q:`Which one says "${snd(x[0],b)}"?`,o:[syl(x[0],b),...[0,1,2].filter(j=>j!==b).map(j=>syl(x[0],j)),syl(other[0],b)],glyph:true,why:`${snd(x[0],b)} is ${x[1]} with ${HARAKAT[b][1]}: ${syl(x[0],b)}`});});
+  steps.push({t:'quiz',qs:shuffle(qs),grid:true});return steps;
+}
+function costumeSteps(set,i,pool){
+  const steps=[{t:'say',text:i===0?`Letters dress up, {name}! When a letter sits inside a word, it wears a costume: one for the start, one for the middle and one for the end. Tap each costume to see it in a real word.`:`Costume time, {name}! Tap each costume and find the letter in gold.`}];
+  set.forEach(x=>steps.push({t:'forms',x:x[0],name:x[1],prompt:`The costumes of ${x[1]}`}));
+  const qs=[];
+  set.forEach(x=>{const cs=costumes(x[0]),c=cs.length===2?cs[1]:cs[1+Math.floor(Math.random()*3)];
+    const labels=cs.length===2?['End','Start','Middle']:['Start','Middle','End','Alone'];
+    qs.push({q:`Which costume is ${x[1]} wearing?`,big:c.g,o:[c.k,...labels.filter(z=>z!==c.k).slice(0,cs.length===2?2:3)],why:`${c.g} is ${x[1]} at the ${c.k==='End'?'end':c.k==='Start'?'start':'middle'} of a word, like ${c.w[2]}.`});
+    const w=cs[1+Math.floor(Math.random()*(cs.length-1))].w;
+    qs.push({q:'Which letter is hiding in gold?',big:hlWord(w[0],w[1],w[1]+1),o:[x[0],...shuffle(pool.filter(y=>y!==x)).slice(0,3).map(y=>y[0])],glyph:true,why:`It is ${x[1]}, in ${w[2]} (${w[3]}).`});});
+  steps.push({t:'quiz',qs:shuffle(qs),grid:true});return steps;
+}
+function wordSteps(R,i){
+  const steps=[{t:'say',text:i===0?`Now the cars join up to make real words, {name}! Push the car from one sound to the next, then read the whole word.`:`More words for you to read, {name}!`}];
+  R.w.forEach(w=>steps.push({t:'road',prompt:`Read the word ${w[3]}`,word:w[0],
+    stops:[...w[1].map((s,j)=>({sign:s,name:'Sound '+(j+1),car:s,eq:s,snd:w[2].split('-')[j],ar:s,a:w[1].slice(0,j).join('').length,b:w[1].slice(0,j+1).join('').length})),{sign:'🏁',name:'Read it!',car:w[0],eq:w[0],snd:w[3],ar:w[0],a:0,b:w[0].length,mean:w[4]}]}));
+  R.w.slice(0,2).forEach(w=>{const dj=Math.floor(Math.random()*3),base=w[1][dj],h=HARAKAT.findIndex(z=>base.endsWith(z[0])),dec=base.slice(0,-1)+HARAKAT[(h+1)%3][0];
+    steps.push({t:'build',prompt:`Build the word ${w[3]} (${w[4]}). Tap the sounds from right to left.`,tiles:shuffle([...w[1],dec]),target:w[1],tr:w[3],mean:w[4]})});
+  const qs=[];R.w.forEach(w=>{const others=R.w.filter(z=>z!==w);
+    qs.push({q:`Which word says "${w[3]}"?`,o:[w[0],...others.map(z=>z[0])],glyph:true,why:`${w[0]} is ${w[2]}: ${w[3]}, ${w[4]}.`});
+    qs.push({q:'What does this word say?',big:w[0],o:[w[3],...shuffle(others).slice(0,2).map(z=>z[3])],why:`${w[0]} says ${w[3]}. It means ${w[4]}.`});});
+  steps.push({t:'quiz',qs:shuffle(qs)});return steps;
+}
+function nameSteps(){
+  const nm=arNameOf(ui.kid),en=kidName();
+  if(!nm)return [{t:'say',text:`Your name in Arabic is coming soon, {name}! Ask Daddy to add it in the Parents' corner, then come back and build it.`}];
+  const t=[...nm];
+  return [{t:'say',text:`The most special word of all, {name}: your own name! Find each letter and build it from right to left.`},
+   {t:'build',prompt:`Build your name: ${en}`,tiles:shuffle([...t,...shuffle(LETTERS.filter(x=>!t.includes(x[0]))).slice(0,2).map(x=>x[0])]),target:t,tr:en,mean:'that is you!',names:true},
+   {t:'build',prompt:`One more time, a little faster!`,tiles:shuffle([...t,...shuffle(LETTERS.filter(x=>!t.includes(x[0]))).slice(0,3).map(x=>x[0])]),target:t,tr:en,mean:'MashaAllah!',names:true}];
+}
+const RD=[];
+LV.forEach((l,i)=>{
+  RD.push({id:'rv'+(i+1),world:'rd',kind:'v',title:'Vowel road '+(i+1),ar:l.set.map(x=>syl(x[0],0)).join(' '),sub:'Letter cars '+l.set.map(x=>x[0]).join(' ')+' pick up fatha, kasra and damma',need:l.id,auto:true,gen:true,make:()=>vowelSteps(l.set,i)});
+  RD.push({id:'rc'+(i+1),world:'rd',kind:'c',title:'Letter costumes '+(i+1),ar:l.set.map(x=>x[0]).join(' '),sub:'Start, middle and end shapes in real words',need:l.id,auto:true,gen:true,make:()=>costumeSteps(l.set,i,LETTERS.slice(0,i*4+4))});
+});
+RWORDS.forEach((R,i)=>RD.push({id:'rw'+(i+1),world:'rd',kind:'w',title:R.title,ar:R.w.map(w=>w[0]).join(' '),sub:R.sub,need:'ar7',auto:true,gen:true,make:()=>wordSteps(R,i)}));
+RD.push({id:'rname',world:'rd',kind:'n',title:'Build my name',ar:'',sub:'Your own name in Arabic letters',need:'ar7',auto:true,gen:true,make:nameSteps});
+const RDICON={v:'🚗',c:'👗',w:'📖',n:'🏷️'};
 
 
 /* ===================== STORIES (no people are ever drawn) ===================== */
@@ -1065,6 +1213,7 @@ function certList(k){
   if(worldDone('aq',k))out.push({key:'world-aq',title:'Knowing Allah',line:'completed Knowing Allah, the three kinds of Tawheed'});
   if(worldDone('ad',k))out.push({key:'world-ad',title:'Daily duas',line:'learned all ten daily duas'});
   if(worldDone('ar',k))out.push({key:'world-ar',title:'Arabic letters',line:'learned all the Arabic letters, from Alif to Yaa'});
+  if(worldDone('rd',k))out.push({key:'world-rd',title:'Reading Road',line:'drove the whole Reading Road and read real Arabic words'});
   if(worldDone('sk',k))out.push({key:'world-sk',title:'Stack it champion',line:'stacked the Prophets, their families and the pillars of Islam and Iman'});
   if((P.streak||0)>=7)out.push({key:'streak7',title:'7-day streak',line:'learned every day for 7 days in a row'});
   if((P.streak||0)>=30)out.push({key:'streak30',title:'30-day streak',line:'learned every day for 30 days in a row'});
@@ -1379,6 +1528,7 @@ const WORLDS={
  aq:{name:'Knowing Allah',sub:'Aqeedah island 1',icon:'🌙',cls:'w-aq',lessons:AQ,seq:true},
  ad:{name:'My daily duas',sub:'Adhkar',icon:'💫',cls:'w-ad',lessons:AD,seq:false},
  ar:{name:'Arabic letters',sub:'Alif to Yaa',icon:'ا',cls:'w-ar',lessons:LV,seq:true},
+ rd:{name:'Reading Road',sub:'Letter cars, vowels, costumes and words',icon:'🚗',cls:'w-rd',lessons:RD,seq:true},
  st:{name:'The Story Room',sub:'Stories of the Prophets',icon:'📜',cls:'w-st',lessons:STORIES,seq:false},
  sk:{name:'Stack it',sub:'Put things in the right order',icon:'🧩',cls:'w-sk',lessons:SK,seq:false},
  hz:{name:"Qur'an: Juz 'Amma",sub:'Learn the short surahs by heart',icon:'📖',cls:'w-hz',lessons:HZ,seq:true},
@@ -1388,7 +1538,7 @@ const SOON=[['💧','Wudu and salah','Step by step, the Sunnah way'],['🌷','Ak
 const SYMS=['🌙','⭐','🌸','🌷','🌻','🕌','💎','🌈','🍀','📖','🌿','🍉'];
 const SYMBG=['var(--rose-soft)','var(--green-soft)','var(--gold-soft)','var(--sky)'];
 const DEEDS=['I helped Ummi','I helped Daddy','I said salam first','I shared with someone','I told the truth','I said Bismillah before eating','I was kind to my cousin','I said sorry'];
-const ALL=[...AQ,...AD,...LV,...STORIES,...SK,...HC,...HZ];
+const ALL=[...AQ,...AD,...LV,...RD,...STORIES,...SK,...HC,...HZ];
 const byId=Object.fromEntries(ALL.map(l=>[l.id,l]));
 
 /* ===================== STATE + STORAGE ===================== */
@@ -1491,7 +1641,7 @@ const fill=t=>esc(t).replace('{name}',esc(kidName()));
 function prog(id){return S.progress[id]||(S.progress[id]={done:{},log:[],streak:0,lastDay:''})}
 const approved=l=>l.auto||!!S.approvals[l.id];
 function doneDay(id){const e=(prog(ui.kid).log||[]).find(x=>x.l===id);return e?dayKey(new Date(e.at)):''}
-function unlocked(l){if(l.world==='st')return storyOpen(l);const w=WORLDS[l.world];if(!w.seq)return true;const i=w.lessons.indexOf(l);if(i===0)return true;const prev=w.lessons[i-1];if(!prog(ui.kid).done[prev.id])return false;if(l.world==='st')return doneDay(prev.id)!==dayKey();return true}
+function unlocked(l){if(l.world==='st')return storyOpen(l);if(l.need&&!prog(ui.kid).done[l.need])return false;const w=WORLDS[l.world];if(!w.seq)return true;const i=w.lessons.indexOf(l);if(i===0)return true;const prev=w.lessons[i-1];if(!prog(ui.kid).done[prev.id])return false;if(l.world==='st')return doneDay(prev.id)!==dayKey();return true}
 function starsTxt(n){return '★'.repeat(n)+'☆'.repeat(3-n)}
 let toastT;function toast(m){m=noFaces(m);let t=document.querySelector('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');document.body.appendChild(t)}t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>t.hidden=true,2600)}
 let arVoice=null;function loadVoices(){try{arVoice=speechSynthesis.getVoices().find(v=>/^ar/i.test(v.lang))||null}catch(e){}}
@@ -1530,7 +1680,7 @@ function autoRead(force){
     if(s.t==='say'||s.t==='key'||s.t==='daddy')txt=s.text;
     else if(s.t==='story'){const sl=s.slides[st.k],lg=kidLang(),sel=narSel(L.id,lg);key+='|'+st.k;if(sel==='none')return;if(narHasPage(L.id,st.k,lg,sel)){if(force||key!==lastSpoken){lastSpoken=key;setTimeout(()=>narPlay(L.id,st.k,lg,sel,true),250)}return}if(!force&&!readOn())return;txt=sl?sl.text+(sl.ay?' '+sl.ay.en:''):''}
     else if(s.t==='quiz'){const q=s.qs[st.q];key+='|q'+st.q+(st.ans!=null?'a':'');if(q)txt=st.ans!=null?(st.ans===q.o[0]?'Yes! ':'Not quite. ')+(q.why||''):q.q+' Is it: '+(st.order&&st.order[st.q]||q.o).join(', or ')+'?'}
-    else if(s.t==='tap'||s.t==='stack'||s.t==='match'||s.t==='sort')txt=s.prompt;
+    else if(s.t==='tap'||s.t==='stack'||s.t==='match'||s.t==='sort'||s.t==='road'||s.t==='forms'||s.t==='build')txt=s.prompt;
     else if(s.t==='hayah')txt='Ayah '+s.a+'. Listen, and say it after the reciter. '+s.en}
   else if(ui.screen==='flash'&&ui.F&&ui.F.q[ui.F.i]){const c=ui.F.q[ui.F.i];key='f'+ui.F.i+ui.F.flip;txt=ui.F.flip?'The answer is: '+c.a:c.q}
   else if(ui.screen==='score'&&ui.result){key='score'+ui.result.id;txt=ui.result.stars===3?'MashaAllah, perfect!':'Well done, '+kidName()+'!'}
@@ -1663,7 +1813,7 @@ function gardenPane(){
   ${whosHere()}
   <div class="garden slim">${gardenSVG(done+deedsOk(k)+(P.flashDays||0),trees)}</div>
   <section class="sect"><h2 class="h2s">Today's three</h2><div class="today3">${tasks.map(t=>{const W=WORLDS[t.w];return `<button class="t3 ${t.did?'done':''}" ${t.w!=='ar'?`data-act="world" data-w="${t.w}"`:t.nx?`data-act="open" data-id="${t.nx.id}"`:'disabled'}><span class="ic ${t.w==='ar'?'ar':''}">${t.did?'✅':W.icon}</span><b>${short[t.w]}</b><small>${t.w==='aq'&&t.nx?'Stop '+(AQ.indexOf(t.nx)+1)+': '+esc(t.nx.title.replace(/^Allah is /,'')):t.w==='ad'?(t.did?'Done! Pick another':'All '+AD.length+' duas'):t.nx?esc(t.nx.title):(t.did?'Done!':'Waiting for Daddy')}</small></button>`}).join('')}</div></section>
-  <section class="sect"><h2 class="h2s">Play and learn</h2><div class="tiles">${['st','hz','sk','aq','ad','ar','hc'].map(tile).join('')}
+  <section class="sect"><h2 class="h2s">Play and learn</h2><div class="tiles">${['st','rd','hz','sk','aq','ad','ar','hc'].map(tile).join('')}
    ${wqTile(k)}
    <button class="tile w-fl" data-act="flash"><span class="ic">🗂️</span><b>Flashcards</b><small>${(()=>{const n=flashDue(k);return n?n+' ready':flashDeck(k).length?'Done today ✅':'After a lesson'})()}</small></button>
    <button class="tile w-duel" data-act="${dOpen?'duelPick':'duelUnlock'}"><span class="ic">${dOpen?'⚔️':'🔒'}</span><b>Duel with Daddy</b><small>${dOpen?(D.played?`${D.won} wins`:'Play now'):'After a lesson'}</small></button>
@@ -1715,11 +1865,44 @@ function letterLand(){
   <div class="lland">${LV.map((l,i)=>{const ok=approved(l),un=unlocked(l),d=P.done[l.id],can=ok&&un;
     return `<button class="lset ${can?'':'off'}" style="--h:${hues[i%7]}" ${can?`data-act="open" data-id="${l.id}"`:'disabled'}><div class="spread"><b class="lsn">Set ${i+1}</b>${d?`<span class="stars">${starsTxt(d)}</span>`:can?'<span class="chip rose">Start</span>':'<span class="chip plain">🔒 Locked</span>'}</div><div class="lrow">${l.set.map(x=>`<span class="lt"><span class="lg">${x[0]}</span><span class="le">${(PICW[x[0]]||['·'])[0]}</span><small>${x[1]}</small></span>`).join('')}</div></button>`}).join('')}</div>`;
 }
+function roadLand(){
+  const P=prog(ui.kid),n=RD.filter(l=>P.done[l.id]).length,now=RD.find(l=>unlocked(l)&&!P.done[l.id]),nm=arNameOf(ui.kid);
+  return `<div class="topbar"><button class="back" data-act="home">← My garden</button></div>
+  <div class="world w-rd" style="min-height:auto"><span class="wicon">🚗</span><h1>Reading Road</h1><p>Every letter is a little car. Push it to the vowel stops, try on its costumes, then read real words and build your name. ${n} of ${RD.length} stops done.</p></div>
+  <div class="rland">${RD.map(l=>{const un=unlocked(l),d=P.done[l.id],cur=l===now;
+    const lock=!un?(l.need&&!P.done[l.need]?(l.need==='ar7'?'After all the letters':'After letter set '+l.need.slice(2)):'Finish the stop before'):'';
+    return `<button class="rstop ${un?'':'off'} ${cur?'cur':''} ${d?'done':''}" ${un?`data-act="open" data-id="${l.id}"`:'disabled'} aria-label="${esc(l.title)}${d?', done':''}${un?'':', locked'}"><span class="rdot">${cur?'<img src="img/brio-side.png" alt="">':d?'✓':RDICON[l.kind]}</span><span class="tx"><b>${esc(l.title)}</b><span class="small muted">${esc(l.sub)}</span>${d?`<span class="stars">${starsTxt(d)}</span>`:un?'<span class="chip rose">Go!</span>':`<span class="chip plain">🔒 ${lock}</span>`}</span>${l.kind==='n'?(nm?`<span class="ar rar">${nm}</span>`:''):`<span class="ar rar">${l.ar}</span>`}</button>`}).join('')}
+   <div class="rstop rfin"><span class="rdot">🏁</span><span class="tx"><b>${n===RD.length?'You drove the whole road! MashaAllah':'Finish line'}</b><span class="small muted">Next stop: reading the Qur'an yourself</span></span></div></div>`;
+}
+const roadPos=(i,n)=>10+78*i/n;
+function roadStep(s,st){
+  const n=s.stops.length,p=st.p,o=p?s.stops[p-1]:null,fin=p>=n,to=roadPos(p,n),from=st.anim?roadPos(p-1,n):to;st.anim=false;
+  const signs=s.stops.map((x,i)=>`<div class="rsig ${p>i?'on':''}" style="right:${roadPos(i+1,n)}%"><span class="rsg ar">${x.sign}</span><small>${esc(x.name)}</small></div>`).join('');
+  const label=o?o.car:(s.car||'');
+  let info;
+  if(!o)info=`<p class="say">${esc(s.prompt)}</p>${s.note?`<p class="small muted">${esc(s.note)}</p>`:''}<div class="bigar">${s.word||s.car}</div><p class="small muted" style="text-align:center">Arabic goes from right to left, so the car drives that way too. Tap Push!</p>`;
+  else if(s.word)info=`<div class="bigar rword">${hlWord(s.word,o.a,o.b)}</div><p class="rsnd">${o.mean?'':'says '}<b>${esc(o.snd)}</b></p>${o.mean?`<p class="fb ok" style="text-align:center">It means: ${esc(o.mean)}</p>`:''}`;
+  else info=`<div class="bigar">${o.eq}</div><p class="rsnd">says <b>${esc(o.snd)}</b></p><p class="small muted" style="text-align:center">${esc(o.why)}</p>`;
+  return `<div class="rroad"><div class="rlane"></div>${signs}<div class="rgar" style="right:${roadPos(0,n)}%">🚦</div>
+   <div class="rcar" style="right:${from}%" data-to="${to}">${label?`<span class="rbadge">${label}</span>`:''}<img src="img/brio-side.png" alt="A little car carrying the letter"></div></div>
+   <div class="card stage rinfo">${info}<div class="row" style="justify-content:center">${o?'<button class="btn ghost sm" data-act="hear">🔊 Hear it</button>':''}${fin?'<span class="chip rose">🏁 You made it! Tap Next</span>':`<button class="btn gold" data-act="push">${p?'Push to the next stop ⬅':'Push the car ⬅'}</button>`}</div></div>`;
+}
+function carGo(){const c=document.querySelector('.rcar[data-to]');if(!c)return;void c.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>{c.style.right=c.dataset.to+'%'}))}
+function formsStep(s,st){const cs=costumes(s.x),shy=cs.length===2;
+  return `<h2>${esc(s.prompt)}</h2><p class="muted small">${shy?`${esc(s.name)} is a shy letter. It holds hands with the letter before it, but never with the letter after it. So it has just two costumes.`:'Tap each costume. In each word, the letter is shown in gold.'}</p>
+  <div class="costs">${cs.map((c,i)=>`<button class="cost ${st.open[i]?'open':''}" data-act="costume" data-i="${i}"><small class="ck">${c.k}</small><span class="cg">${c.g}</span>${c.w?`<span class="cw">${hlWord(c.w[0],c.w[1],c.w[1]+1)}</span><span class="small">${st.open[i]?`<b>${esc(c.w[2])}</b> · ${esc(c.w[3])} 🔊`:'Tap me'}</span>`:`<span class="small ${st.open[i]?'':'muted'}">${st.open[i]?'All by itself 🔊':'Tap me'}</span>`}</button>`).join('')}</div>`;
+}
+function buildStep(s,st){const done=st.placed.length===s.target.length,built=st.placed.map(i=>s.tiles[i]).join('');
+  return `<h2>${esc(s.prompt)}</h2><div class="bslot ${done?'ok':''}">${built}${done?'':'<span class="bcur">▏</span>'}</div>
+  ${done?`<div class="fb ok">MashaAllah! ${esc(s.tr)}: ${esc(s.mean)}</div>`:`<p class="small muted" style="text-align:center">${st.placed.length} of ${s.target.length}. Watch the letters hold hands as you add them.</p>`}
+  <div class="btiles">${s.tiles.map((t,i)=>`<button class="btile ${st.used[i]?'used':''}" data-act="tile" data-i="${i}" ${st.used[i]||done?'disabled':''}><span>${t}</span>${s.names&&LNAME[t]?`<small>${esc(LNAME[t])}</small>`:''}</button>`).join('')}</div>`;
+}
 function worldScreen(){
   if(ui.world==='st')return library();
   if(ui.world==='aq')return aqIsland();
   if(ui.world==='ad')return duaDay();
   if(ui.world==='ar')return letterLand();
+  if(ui.world==='rd')return roadLand();
   const W=WORLDS[ui.world],P=prog(ui.kid);
   return `<div class="topbar"><button class="back" data-act="home">← My garden</button></div>${ui.world==='hc'?hijriCard(true):''}
   <div class="world ${W.cls}" style="min-height:auto"><span class="wicon ${ui.world==='ar'?'ar':''}">${W.icon}</span><h1>${W.name}</h1><p>${W.sub}${ui.world==='aq'?' · from Tawheed for Children, Level One, by Dr. Saleh as-Saleh':''}</p></div>
@@ -1754,6 +1937,9 @@ function prepStep(){const s=curStep();const st={};
   if(s.t==='quiz'){st.q=0;st.order=s.qs.map(q=>shuffle(q.o));st.ans=null}
   if(s.t==='tap')st.open={};
   if(s.t==='letters')st.open={};
+  if(s.t==='road')st.p=0;
+  if(s.t==='forms')st.open={};
+  if(s.t==='build'){st.placed=[];st.used={}}
   if(s.t==='sort'){st.items=shuffle(s.items);st.k=0;st.ans=null}
   if(s.t==='match'){st.left=shuffle(s.pairs.map((p,i)=>i));st.right=shuffle(s.pairs.map((p,i)=>i));st.sel=null;st.done={}}
   if(s.t==='count'||s.t==='hayah')st.c=0;
@@ -1764,6 +1950,9 @@ function prepStep(){const s=curStep();const st={};
 function canNext(){const s=curStep(),st=ui.L.st;
   if(s.t==='tap')return Object.keys(st.open).length===s.items.length;
   if(s.t==='letters')return Object.keys(st.open).length===s.set.length;
+  if(s.t==='road')return st.p>=s.stops.length;
+  if(s.t==='forms')return Object.keys(st.open).length===costumes(s.x).length;
+  if(s.t==='build')return st.placed.length===s.target.length;
   if(s.t==='count'||s.t==='hayah')return st.c>=s.n;
   if(s.t==='story')return st.k>=s.slides.length-1;
   if(s.t==='stack')return st.placed.length===s.items.length;
@@ -1782,6 +1971,9 @@ function play(){
   else if(s.t==='story'){const sl=s.slides[st.k];body=`<div class="story" id="story"><div class="scene">${scene(sl.sc)}</div><div class="card stage"><p class="say">${fill(sl.text)}</p>${narBar(l.id,st.k)}${sl.ay?`<div class="ayah"><div class="ar">${sl.ay.ar}</div><p>${esc(sl.ay.en)}</p><span class="src">${esc(sl.ay.ref)}</span><button class="aylisten" data-act="ayPlay" data-ref="${esc(sl.ay.ref)}">▶ Listen</button></div>`:''}</div><div class="spread"><button class="btn ghost sm" data-act="sPrev" ${st.k?'':'disabled'}>← Back</button><span class="sdots" aria-label="Page ${st.k+1} of ${s.slides.length}">${s.slides.map((x,i)=>`<i class="${i===st.k?'on':''}"></i>`).join('')}</span><button class="btn sm" data-act="sNext" ${st.k<s.slides.length-1?'':'disabled'}>Next →</button></div><p class="small muted" style="text-align:center">Swipe the picture or tap Next</p></div>`;}
   else if(s.t==='stack'){const it=s.items;body=`<h2>${esc(s.prompt)}</h2><p class="muted small">${esc(s.hint||'Tap them in the right order, first to last.')}</p><div class="tower">${it.map((x,i)=>`<div class="tslot ${i<st.placed.length?'on':''}"><span class="tn">${i+1}</span>${i<st.placed.length?`<b>${esc(x.t)}</b>${x.ar?`<span class="ar">${x.ar}</span>`:''}`:''}</div>`).join('')}</div><div class="tpool">${st.pool.filter(i=>!st.placed.includes(i)).map(i=>`<button class="tcard" data-act="stk" data-i="${i}"><b>${esc(it[i].t)}</b>${it[i].ar?`<span class="ar">${it[i].ar}</span>`:''}</button>`).join('')}</div>${st.placed.length===it.length?`<div class="fb ok">${esc(s.done||'MashaAllah, perfect!')}</div>`:''}`;}
   else if(s.t==='hayah')body=`<div class="card stage hz"><p class="small muted">Ayah ${s.a}</p><div class="bigar hzar">${s.ar}</div><p class="tr">${esc(s.tr)}</p><p class="small" style="text-align:center">${esc(s.en)}</p><div class="row" style="justify-content:center"><button class="btn gold sm" data-act="ayPlay" data-ref="${s.s}:${s.a}">▶ Listen</button><button class="btn ghost sm" data-act="ayPlay" data-ref="${s.s}:${s.a}" data-rep="3">🔁 Listen 3 times</button></div><div class="counter"><button data-act="count" aria-label="I said it once">${st.c}/${s.n}</button><p class="muted">Say it after the reciter, then tap. ${s.n} times.</p></div></div>`;
+  else if(s.t==='road')body=roadStep(s,st);
+  else if(s.t==='forms')body=formsStep(s,st);
+  else if(s.t==='build')body=buildStep(s,st);
   else if(s.t==='key')body=`<div class="key"><span class="lbl">Remember this</span><p>${fill(s.text)}</p></div>`;
   else if(s.t==='tap')body=`<h2>${esc(s.prompt)}</h2><div class="taps">${s.items.map((it,i)=>`<button class="tapit ${st.open[i]?'open':''}" data-act="tap" data-i="${i}"><span class="ic" aria-hidden="true">${it[0]}</span><b>${esc(it[1])}</b>${st.open[i]?`<span class="rev">${esc(s.reveal)}</span>`:''}</button>`).join('')}</div>`;
   else if(s.t==='letters')body=`<div class="letters">${s.set.map((x,i)=>`<button class="letter ${st.open[i]?'open':''}" data-act="letter" data-i="${i}"><span class="g">${x[0]}</span><b>${x[1]}${arVoice?' 🔊':''}</b>${PICW[x[0]]?`<span class="pw"><span class="pe">${PICW[x[0]][0]}</span><span class="pa">${PICW[x[0]][1]}</span></span>`:''}${st.open[i]?`<span class="small">${x[2]} · sounds like <b>${esc(x[3])}</b>${PICW[x[0]]?` · ${PICW[x[0]][2]}`:''}${kidLang()==='ml'&&LETML[x[0]]?`<br>${LETML[x[0]][0]} · ${LETML[x[0]][1]} = ${LETML[x[0]][2]}`:''}</span>`:'<span class="small muted">Tap me</span>'}</button>`).join('')}</div>`;
@@ -1891,7 +2083,7 @@ function library(){
 }
 /* ---------- duels ---------- */
 function todayTasks(k){const P=prog(k),t=dayKey(),log=(P.log||[]).filter(e=>dayKey(new Date(e.at))===t);
-  return ['aq','ad','ar'].map(w=>{const did=log.some(e=>byId[e.l]?.world===w);const nx=nextIn(w)||(w==='ad'?AD.find(l=>P.done[l.id]):null);return{w,did,nx}})}
+  return ['aq','ad','ar'].map(w=>{const did=log.some(e=>byId[e.l]?.world===w||(w==='ar'&&byId[e.l]?.world==='rd'));const nx=(w==='ar'&&nextIn('rd'))||nextIn(w)||(w==='ad'?AD.find(l=>P.done[l.id]):null);return{w,did,nx}})}
 function duelOpen(k){const t=dayKey();return !!ui.duelUnlocked||(prog(k).log||[]).some(e=>dayKey(new Date(e.at))===t)}
 function learned(k){const P=prog(k);const L=LV.filter(l=>P.done[l.id]).flatMap(l=>l.set);return L.length>=4?L:LETTERS.slice(0,4)}
 const FAMILIES=[['ب','ت','ث','ن','ي'],['ج','ح','خ'],['د','ذ'],['ر','ز'],['س','ش'],['ص','ض'],['ط','ظ'],['ع','غ'],['ف','ق']];
@@ -2052,6 +2244,7 @@ function parents(){
      <div class="field"><label for="kname">Name</label><input id="kname" value="${esc(kid.name)}" autocomplete="off"></div>
      <div class="field"><label for="klang">Story language</label><select id="klang"><option value="en" ${kid.lang!=='ml'?'selected':''}>English</option><option value="ml" ${kid.lang==='ml'?'selected':''}>Malayalam (മലയാളം), after you approve the Malayalam stories</option></select></div>
      <label class="small" style="display:flex;gap:8px;align-items:center;margin:4px 0 10px"><input type="checkbox" id="kread" ${kid.read?'checked':''}> Read everything aloud (for little ones who cannot read yet)</label>
+     <div class="field"><label for="karname">Name in Arabic letters (for "Build my name" on the Reading Road)</label><input id="karname" dir="rtl" lang="ar" value="${esc(kid.arName||(ek!=='new'?arNameOf(ek):''))}" autocomplete="off" placeholder="عناية"></div>
      <div class="field"><label for="kpin">4-number PIN (leave empty for no PIN)</label><input id="kpin" inputmode="numeric" maxlength="4" value="${esc(kid.pin||'')}" autocomplete="off"></div>
      <div class="field"><label>Symbol</label><div class="syms">${SYMS.map(s=>`<button class="${(ui.sym||kid.symbol)===s?'on':''}" data-act="sym" data-s="${s}" aria-label="Symbol ${s}">${s}</button>`).join('')}</div></div>
      <div class="row"><button class="btn rose" data-act="saveKid">Save</button><button class="btn ghost" data-act="editKid" data-id="">Cancel</button>${ek!=='new'?`<button class="btn ghost" data-act="delKid">Remove</button>`:''}</div></div>`:''}
@@ -2226,7 +2419,7 @@ function toggleHeart(kid,key){
 }
 
 /* ---------- gallery ---------- */
-const CERTPIC={first:'🌱','world-aq':'🌙','world-ad':'💫','world-ar':'ا','world-sk':'🧩',streak7:'🔥',streak30:'🏆',flowers25:'🌸',kerala:'🚗'};
+const CERTPIC={first:'🌱','world-aq':'🌙','world-ad':'💫','world-ar':'ا','world-rd':'🚗','world-sk':'🧩',streak7:'🔥',streak30:'🏆',flowers25:'🌸',kerala:'🚗'};
 const TILEBG=['#FCE3EC','#FFF1D1','#DCEDE5','#E3ECFA','#EEE5FA','#FFE6D9'];
 function certThumb(c,i){
   if(c.story&&byId[c.story])return `<span class="gthumb scene">${scene(byId[c.story].slides[0].sc)}</span>`;
@@ -3074,6 +3267,10 @@ app.addEventListener('click',e=>{
    case 'quick':{const q=L.steps.filter(x=>x.t==='quiz');const extra=L.steps.filter(x=>x.t==='daddy');L.steps=[...q,...extra];L.i=0;L.quick=true;L.miss=0;prepStep();render();break;}
    case 'next':if(L.i<L.steps.length-1){L.i++;prepStep();render();window.scrollTo({top:0})}else finishLesson();break;
    case 'tap':st.open[b.dataset.i]=1;render();break;
+   case 'push':{if(st.p>=s.stops.length)break;st.p++;st.anim=true;const o=s.stops[st.p-1];render();carGo();setTimeout(()=>sayAr(o.ar,o.snd),700);break;}
+   case 'hear':{const o=s.stops[st.p-1];if(o)sayAr(o.ar,o.snd);break;}
+   case 'costume':{const i=+b.dataset.i,c=costumes(s.x)[i];st.open[i]=1;render();if(c.w)sayAr(c.w[0],c.w[2]);else sayAr(s.x,s.name);break;}
+   case 'tile':{const i=+b.dataset.i,want=s.target[st.placed.length];if(st.used[i])break;if(s.tiles[i]===want){st.used[i]=1;st.placed.push(i);sayAr(s.tiles[i],s.names?LNAME[s.tiles[i]]:'');if(st.placed.length===s.target.length)setTimeout(()=>sayAr(s.target.join(''),s.tr),900)}else{L.miss++;toast('Not that one. Look again!')}render();break;}
    case 'letter':{st.open[b.dataset.i]=1;const x=s.set[b.dataset.i];explainLetter(x);render();break;}
    case 'sort':{const it=st.items[st.k];st.ans=(+b.dataset.v===it[1]);if(!st.ans)L.miss++;render();break;}
    case 'sortNext':st.k++;st.ans=null;render();break;
@@ -3166,7 +3363,7 @@ app.addEventListener('click',e=>{
    case 'editKid':ui.editKid=id||null;ui.sym=null;render();break;
    case 'sym':ui.sym=b.dataset.s;{const n=document.getElementById('kname')?.value,p=document.getElementById('kpin')?.value;render();if(n!=null)document.getElementById('kname').value=n;if(p!=null)document.getElementById('kpin').value=p;}break;
    case 'saveKid':{const n=document.getElementById('kname').value.trim(),p=document.getElementById('kpin').value.trim();if(!n){toast('Add a name');break}if(p&&!/^\d{4}$/.test(p)){toast('PIN must be 4 numbers, or empty');break}
-     const k=ui.editKid==='new'?uid():ui.editKid;S.kids[k]=Object.assign({},S.kids[k]||{},{name:n,pin:p,symbol:ui.sym||S.kids[k]?.symbol||'🌸',read:!!(document.getElementById('kread')||{}).checked,lang:(document.getElementById('klang')||{}).value==='ml'?'ml':'en'});saveKid(k);if(!S.progress[k]){prog(k);saveProg(k)}ui.editKid=null;toast('Saved');render();break;}
+     const k=ui.editKid==='new'?uid():ui.editKid;S.kids[k]=Object.assign({},S.kids[k]||{},{name:n,pin:p,symbol:ui.sym||S.kids[k]?.symbol||'🌸',read:!!(document.getElementById('kread')||{}).checked,lang:(document.getElementById('klang')||{}).value==='ml'?'ml':'en',arName:((document.getElementById('karname')||{}).value||'').replace(/[^\u0600-\u06FF]/g,'')});saveKid(k);if(!S.progress[k]){prog(k);saveProg(k)}ui.editKid=null;toast('Saved');render();break;}
    case 'delKid':{const k=ui.editKid;if(!S.kids[k])break;if(!confirm(`Remove ${S.kids[k].name} and all of their progress? This cannot be undone.`))break;
      delete S.kids[k];del('kids/'+k);delete S.progress[k];del('progress/'+k);
      Object.keys(S.deeds||{}).forEach(d=>{if(S.deeds[d].kid===k){delete S.deeds[d];del('deeds/'+d)}});
