@@ -25,8 +25,8 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script>window.LL_FB={apiKey:"AIzaSyAIZ4JyxxZPBcPD5OHjQ-hpofP-KJwHtzE",authDomain:"little-lantern-b8a7b.firebaseapp.com",projectId:"little-lantern-b8a7b",storageBucket:"little-lantern-b8a7b.firebasestorage.app",messagingSenderId:"598122924180",appId:"1:598122924180:web:2bf132131983ea04d74c81"};window.LL_NTFY="little-lantern-17b8f6b09be7";</script>
-<meta name="ll-build" content="202611301231">
-<script>window.LL_BUILD="202611301231";(function(){var busy=0;function chk(){if(busy||document.hidden)return;busy=1;fetch("./?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="ll-build" content="(\d+)"/);if(m&&m[1]!==window.LL_BUILD&&!/play|duel/.test((typeof ui!=="undefined"&&ui.screen)||""))location.reload()}).catch(function(){}).then(function(){busy=0})}document.addEventListener("visibilitychange",chk);setInterval(chk,300000);setTimeout(chk,4000)})();</script>
+<meta name="ll-build" content="202611301241">
+<script>window.LL_BUILD="202611301241";(function(){var busy=0;function chk(){if(busy||document.hidden)return;busy=1;fetch("./?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/name="ll-build" content="(\d+)"/);if(m&&m[1]!==window.LL_BUILD&&!/play|duel/.test((typeof ui!=="undefined"&&ui.screen)||""))location.reload()}).catch(function(){}).then(function(){busy=0})}document.addEventListener("visibilitychange",chk);setInterval(chk,300000);setTimeout(chk,4000)})();</script>
 </head>
 <body>
 <title>Little Lantern</title>
@@ -682,6 +682,14 @@ th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--mu
 .btile span{font-family:var(--f-ar);font-size:2.2rem;line-height:1.35}
 .btile small{font-size:.62rem;font-weight:700;color:var(--muted)}
 .btile.used{opacity:.25}
+.qline{display:flex;flex-wrap:wrap;direction:rtl;justify-content:center;align-items:flex-end;gap:6px 4px;padding:14px 8px;border-radius:20px;background:var(--gold-soft);border:2px solid var(--line)}
+.qw{position:relative;display:flex;flex-direction:column;align-items:center;padding:2px 6px 4px;border-radius:14px;border:2px solid transparent;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+.qw .qa{font-family:var(--f-ar);font-size:2.1rem;line-height:1.9}
+.qw small{font-size:.7rem;font-weight:700;color:var(--rose);direction:ltr}
+.qw.read{background:var(--green-soft)}.qw.read .qa{color:var(--green)}
+.qw.next{border-color:var(--gold);background:var(--surface)}
+.qcar{position:absolute;top:-22px;left:50%;transform:translateX(-50%)}.qcar img{width:44px;height:auto;display:block}
+.qend{font-family:var(--f-ar);font-size:1.5rem;color:var(--gold);align-self:center}
 </style>
 
 <div id="app" aria-live="polite"></div>
@@ -913,13 +921,14 @@ function costumeSteps(set,i,pool){
   steps.push({t:'quiz',qs:shuffle(qs),grid:true});return steps;
 }
 function wordSteps(R,i){
-  const steps=[{t:'say',text:i===0?`Now the cars join up to make real words, {name}! Push the car from one sound to the next, then read the whole word.`:`More words for you to read, {name}!`}];
+  const steps=[{t:'say',text:R.intro||(i===0?`Now the cars join up to make real words, {name}! Push the car from one sound to the next, then read the whole word.`:`More words for you to read, {name}!`)}];if(R.key)steps.push({t:'key',text:R.key});
+  const sn=w=>Array.isArray(w[2])?w[2]:w[2].split('-');
   R.w.forEach(w=>steps.push({t:'road',prompt:`Read the word ${w[3]}`,word:w[0],
-    stops:[...w[1].map((s,j)=>({sign:s,name:'Sound '+(j+1),car:s,eq:s,snd:w[2].split('-')[j],ar:s,a:w[1].slice(0,j).join('').length,b:w[1].slice(0,j+1).join('').length})),{sign:'🏁',name:'Read it!',car:w[0],eq:w[0],snd:w[3],ar:w[0],a:0,b:w[0].length,mean:w[4]}]}));
-  R.w.slice(0,2).forEach(w=>{const dj=Math.floor(Math.random()*3),base=w[1][dj],h=HARAKAT.findIndex(z=>base.endsWith(z[0])),dec=base.slice(0,-1)+HARAKAT[(h+1)%3][0];
+    stops:[...w[1].map((s,j)=>({sign:s,name:'Sound '+(j+1),car:s,eq:s,snd:sn(w)[j],ar:s,a:w[1].slice(0,j).join('').length,b:w[1].slice(0,j+1).join('').length})),{sign:'🏁',name:'Read it!',car:w[0],eq:w[0],snd:w[3],ar:w[0],a:0,b:w[0].length,mean:w[4]}]}));
+  R.w.slice(0,2).forEach(w=>{const ok=w[1].filter(x=>HARAKAT.some(z=>x.endsWith(z[0]))),base=ok[Math.floor(Math.random()*ok.length)]||w[1][0],h=HARAKAT.findIndex(z=>base.endsWith(z[0])),dec=base.slice(0,-1)+HARAKAT[(h+1)%3][0];
     steps.push({t:'build',prompt:`Build the word ${w[3]} (${w[4]}). Tap the sounds from right to left.`,tiles:shuffle([...w[1],dec]),target:w[1],tr:w[3],mean:w[4]})});
   const qs=[];R.w.forEach(w=>{const others=R.w.filter(z=>z!==w);
-    qs.push({q:`Which word says "${w[3]}"?`,o:[w[0],...others.map(z=>z[0])],glyph:true,why:`${w[0]} is ${w[2]}: ${w[3]}, ${w[4]}.`});
+    qs.push({q:`Which word says "${w[3]}"?`,o:[w[0],...others.map(z=>z[0])],glyph:true,why:`${w[0]} is ${sn(w).join(' · ')}: ${w[3]}, ${w[4]}.`});
     qs.push({q:'What does this word say?',big:w[0],o:[w[3],...shuffle(others).slice(0,2).map(z=>z[3])],why:`${w[0]} says ${w[3]}. It means ${w[4]}.`});});
   steps.push({t:'quiz',qs:shuffle(qs)});return steps;
 }
@@ -938,7 +947,63 @@ LV.forEach((l,i)=>{
 });
 RWORDS.forEach((R,i)=>RD.push({id:'rw'+(i+1),world:'rd',kind:'w',title:R.title,ar:R.w.map(w=>w[0]).join(' '),sub:R.sub,need:'ar7',auto:true,gen:true,make:()=>wordSteps(R,i)}));
 RD.push({id:'rname',world:'rd',kind:'n',title:'Build my name',ar:'',sub:'Your own name in Arabic letters',need:'ar7',auto:true,gen:true,make:nameSteps});
-const RDICON={v:'🚗',c:'👗',w:'📖',n:'🏷️'};
+const RDICON={v:'🚗',c:'👗',w:'📖',n:'🏷️',q:'📗'};
+/* ---------- Reading Road part 2: long vowels, sukoon, tanween, shadda, Al, mushaf signs, then reading real Qur'an ---------- */
+const MADD=[['ا','َ','aa'],['ي','ِ','ee'],['و','ُ','oo']];
+function longSteps(letters,i){
+  const L=letters.map(c=>LETTERS.find(x=>x[0]===c));
+  const steps=[{t:'say',text:i===0?`Now the cars get helpers, {name}! Alif, Yaa and Waaw ride behind a letter and stretch its sound: ba becomes baa. Hold the sound for two counts, like a car going slowly.`:`More stretchy sounds, {name}! Remember: hold them for two counts.`},
+   {t:'key',text:'Fatha + Alif says a long "aa": بَا. Kasra + Yaa says a long "ee": بِي. Damma + Waaw says a long "oo": بُو.'}];
+  L.forEach(x=>steps.push({t:'road',prompt:`Push the ${x[1]} car. It picks up a helper letter at each stop.`,car:x[0],name:x[1],note:x[0]==='ل'?'When Laam holds hands with Alif, they make a special shape: لَا (laa).':'',
+    stops:MADD.map((m,j)=>({sign:'◌'+m[1]+m[0],name:['Alif','Yaa','Waaw'][j],car:x[0]+m[1]+m[0],eq:`${x[0]+m[1]} + ${m[0]} = ${x[0]+m[1]+m[0]}`,snd:LSND[x[0]]+m[2],ar:x[0]+m[1]+m[0],why:`Stretch it: ${LSND[x[0]]+m[2]}, for two counts.`}))}));
+  const qs=[];
+  L.forEach(x=>{const j=Math.floor(Math.random()*3),m=MADD[j],k=(j+1)%3;
+    qs.push({q:'What does this say?',big:x[0]+m[1]+m[0],o:[LSND[x[0]]+m[2],LSND[x[0]]+HARAKAT[j][2],LSND[x[0]]+MADD[k][2]],why:`${x[0]+m[1]+m[0]} is long: ${LSND[x[0]]+m[2]}. Short ${x[0]+m[1]} would be ${LSND[x[0]]+HARAKAT[j][2]}.`});
+    qs.push({q:`Which one is the long "${LSND[x[0]]+m[2]}"?`,o:[x[0]+m[1]+m[0],x[0]+m[1],x[0]+MADD[k][1]+MADD[k][0]],glyph:true,why:`The helper letter ${m[0]} makes it long.`});});
+  steps.push({t:'quiz',qs:shuffle(qs),grid:true});return steps;
+}
+function tanweenSteps(){
+  const T=[['ً','Fathatan','an'],['ٍ','Kasratan','in'],['ٌ','Dammatan','un']],L=['ب','د','ر','ن'].map(c=>LETTERS.find(x=>x[0]===c));
+  const steps=[{t:'say',text:`Double vowels, {name}! When a vowel sign is written twice, the letter says its vowel and then a little "n". It is called tanween.`},
+   {t:'key',text:'Two fathas say "an": بً. Two kasras say "in": بٍ. Two dammas say "un": بٌ. Two fathas usually come with an extra Alif that you do not read: بًا is still "ban".'}];
+  L.forEach(x=>steps.push({t:'road',prompt:`Push the ${x[1]} car to the double vowel stops.`,car:x[0],name:x[1],stops:T.map(t=>({sign:'◌'+t[0],name:t[1],car:x[0]+t[0],eq:`${x[0]} + ◌${t[0]} = ${x[0]+t[0]}`,snd:LSND[x[0]]+t[2],ar:x[0]+t[0],why:`${t[1]}: ${LSND[x[0]]}, then a little n.`}))}));
+  steps.push({t:'road',prompt:'Read a word from Surah al-Ikhlas: ahadun',word:'أَحَدٌ',stops:[{sign:'أَ',name:'Sound 1',car:'أَ',eq:'أَ',snd:'a',ar:'أَ',a:0,b:2},{sign:'حَ',name:'Sound 2',car:'حَ',eq:'حَ',snd:'ḥa',ar:'حَ',a:2,b:4},{sign:'دٌ',name:'Sound 3',car:'دٌ',eq:'دٌ',snd:'dun',ar:'دٌ',a:4,b:6},{sign:'🏁',name:'Read it!',car:'أَحَدٌ',eq:'أَحَدٌ',snd:'aḥadun',ar:'أَحَدٌ',a:0,b:6,mean:'One. Allah is One (Surah al-Ikhlas 112:1).'}]});
+  const qs=[];L.forEach(x=>{const j=Math.floor(Math.random()*3);qs.push({q:'What does this say?',big:x[0]+T[j][0],o:[LSND[x[0]]+T[j][2],LSND[x[0]]+HARAKAT[j][2],LSND[x[0]]+T[(j+1)%3][2]],why:`Double ${HARAKAT[j][1].toLowerCase()} says ${LSND[x[0]]+T[j][2]}.`})});
+  qs.push({q:'What does أَحَدٌ say?',o:['aḥadun','aḥada','aḥidu'],why:'أَ a, حَ ḥa, دٌ dun: aḥadun, one.'});
+  steps.push({t:'quiz',qs:shuffle(qs)});return steps;
+}
+const RWORDS2=[
+ {id:'rs',title:'Sukoon: the stop sign',sub:'A letter with no vowel',intro:`Meet the stop sign, {name}! A little circle on a letter is called sukoon. It means: stop, no vowel. The letter sticks to the sound before it.`,key:'Sukoon looks like a little circle: نْ. In the Qur\'an you will often see it shaped like this: نۡ. Both mean stop.',
+  w:[['مِنْ',['مِ','نْ'],['mi','n'],'min','from'],['لَمْ',['لَ','مْ'],['la','m'],'lam','did not'],['قُلْ',['قُ','لْ'],['qu','l'],'qul','say'],['هَلْ',['هَ','لْ'],['ha','l'],'hal','is there?']]},
+ {id:'rsh',title:'Shadda: the double letter',sub:'Say the letter twice',intro:`This little sign looks like a tiny w, {name}. It is called shadda. It means: say the letter twice, once with a stop and once with its vowel.`,key:'Shadda ( ّ ) doubles a letter: رَبِّ is rab-bi. Press on the letter a little longer.',
+  w:[['رَبِّ',['رَ','بِّ'],['ra','bbi'],'rabbi','my Lord'],['إِنَّ',['إِ','نَّ'],['i','nna'],'inna','indeed'],['ثُمَّ',['ثُ','مَّ'],['thu','mma'],'thumma','then'],['كُلُّ',['كُ','لُّ'],['ku','llu'],'kullu','every']]},
+ {id:'ral',title:'Al: moon and sun letters',sub:'The word "the", and Allah\'s name',intro:`Al means "the", {name}. With moon letters you say the Laam: al-qamar. With sun letters the Laam hides, and the next letter gets a shadda: ash-shams.`,key:'Moon letters let the Laam shine: الْقَمَرُ al-qamaru. Sun letters hide the Laam: الشَّمْسُ ash-shamsu. And the most beautiful name: اللَّهُ, Allah.',
+  w:[['الْقَمَرُ',['الْ','قَ','مَ','رُ'],['al','qa','ma','ru'],'al-qamaru','the moon'],['الشَّمْسُ',['الشَّ','مْ','سُ'],['ash-sha','m','su'],'ash-shamsu','the sun (the Laam hides)'],['النُّورُ',['النُّو','رُ'],['an-noo','ru'],'an-nooru','the light (the Laam hides)'],['اللَّهُ',['اللَّ','هُ'],['Al-la','hu'],'Allahu','Allah']]}
+];
+const sgn=g=>g[0]==='ٱ'?g[0]:'◌'+g[0];
+const QSIGNS=[['ۡ','Sukoon','The Qur\'an\'s stop sign. No vowel.','قُلۡ','qul'],['ٱ','Quiet Alif','Skip it when you join from the word before: هُوَ ٱللَّهُ is huwa-llahu.','ٱللَّهُ','Allahu'],['ٰ','Standing fatha','A tiny Alif on top. Read a long "aa".','مَٰلِكِ','maaliki'],['ٓ','Stretch sign','Stretch the sound longer than two counts.','إِنَّآ','innaa'],['ۥ','Tiny Waaw','Read a long "oo".','لَهُۥ','lahoo']];
+function signSteps(){
+  return [{t:'say',text:`You are nearly ready to read the Qur'an yourself, {name}! The mushaf has a few special signs. Let us meet them.`},
+   {t:'signs',prompt:'Signs in the mushaf'},
+   {t:'quiz',qs:shuffle(QSIGNS.map((g,i)=>({q:'What does this sign mean?',big:sgn(g),o:[g[1],...shuffle(QSIGNS.filter(z=>z!==g)).slice(0,2).map(z=>z[1])],why:`${g[1]}: ${g[2]}`})))}];
+}
+const QREAD=[[112,'Al-Ikhlas','الإخلاص'],[108,'Al-Kawthar','الكوثر'],[1,'Al-Fatihah','الفاتحة'],[103,"Al-'Asr",'العصر'],[113,'Al-Falaq','الفلق'],[114,'An-Nas','الناس']];
+const trFix=t=>String(t).replace(/\b([Aa])l([^aeiou'\s])\2/g,(m,a,c)=>a+c+'-'+c);
+function qreadSteps(n){
+  const e=HZDATA.find(x=>x[0]===n),vs=e[4],t=e[1];
+  const steps=[{t:'say',text:`Bismillah, {name}! This is real Qur'an, the words of Allah. Read Surah ${t} yourself, one word at a time, from right to left. Then listen to the reciter to check.`}];
+  vs.forEach((v,i)=>{const w=v[0].split(' '),tr=v[1].split(' ');steps.push({t:'qread',prompt:`Read ayah ${i+1}`,s:n,a:i+1,words:w,tr:tr.length===w.length?tr.map(trFix):[],en:v[2]})});
+  steps.push({t:'say',text:`MashaAllah! Now read the whole of Surah ${t} from the start, then listen to the reciter.`,surah:n,count:vs.length});
+  steps.push({t:'daddy',text:`Read Surah ${t} to Daddy or Ummi, looking at the words. When you read it well, they put in their PIN.`});
+  return steps;
+}
+[['rl1','Long vowels 1','بَا بِي بُو',['ب','ت','ن','ق']],['rl2','Long vowels 2','سَا كِي مُو',['س','ك','م','ل']]].forEach((x,i)=>RD.push({id:x[0],world:'rd',kind:'w',title:x[1],ar:x[2],sub:'Helper letters stretch the sound',need:'ar7',auto:true,gen:true,make:()=>longSteps(x[3],i)}));
+RD.push({id:'rs',world:'rd',kind:'w',title:RWORDS2[0].title,ar:RWORDS2[0].w.map(w=>w[0]).join(' '),sub:RWORDS2[0].sub,need:'ar7',auto:true,gen:true,make:()=>wordSteps(RWORDS2[0],1)});
+RD.push({id:'rt',world:'rd',kind:'w',title:'Tanween: double vowels',ar:'بً بٍ بٌ',sub:'Say the vowel, then a little n',need:'ar7',auto:true,gen:true,make:tanweenSteps});
+RWORDS2.slice(1).forEach(R=>RD.push({id:R.id,world:'rd',kind:'w',title:R.title,ar:R.w.map(w=>w[0]).join(' '),sub:R.sub,need:'ar7',auto:true,gen:true,make:()=>wordSteps(R,1)}));
+RD.push({id:'rsg',world:'rd',kind:'w',title:'Signs in the mushaf',ar:'ۡ ٱ ٰ ٓ',sub:'The special marks you will see in the Qur\'an',need:'ar7',auto:true,gen:true,make:signSteps});
+QREAD.forEach(q=>RD.push({id:'rq'+q[0],world:'rd',kind:'q',title:'Read Surah '+q[1],ar:q[2],sub:"Read real Qur'an yourself, then check with the reciter",need:'ar7',auto:true,gen:true,make:()=>qreadSteps(q[0])}));
+
 
 
 /* ===================== STORIES (no people are ever drawn) ===================== */
@@ -1711,7 +1776,7 @@ function autoRead(force){
     if(s.t==='say'||s.t==='key'||s.t==='daddy')txt=s.text;
     else if(s.t==='story'){const sl=s.slides[st.k],lg=kidLang(),sel=narSel(L.id,lg);key+='|'+st.k;if(sel==='none')return;if(narHasPage(L.id,st.k,lg,sel)){if(force||key!==lastSpoken){lastSpoken=key;setTimeout(()=>narPlay(L.id,st.k,lg,sel,true),250)}return}if(!force&&!readOn())return;txt=sl?sl.text+(sl.ay?' '+sl.ay.en:''):''}
     else if(s.t==='quiz'){const q=s.qs[st.q];key+='|q'+st.q+(st.ans!=null?'a':'');if(q)txt=st.ans!=null?(st.ans===q.o[0]?'Yes! ':'Not quite. ')+(q.why||''):q.q+' Is it: '+(st.order&&st.order[st.q]||q.o).join(', or ')+'?'}
-    else if(s.t==='tap'||s.t==='stack'||s.t==='match'||s.t==='sort'||s.t==='road'||s.t==='forms'||s.t==='build')txt=s.prompt;
+    else if(s.t==='tap'||s.t==='stack'||s.t==='match'||s.t==='sort'||s.t==='road'||s.t==='forms'||s.t==='build'||s.t==='signs'||s.t==='qread')txt=s.prompt;
     else if(s.t==='hayah')txt='Ayah '+s.a+'. Listen, and say it after the reciter. '+s.en}
   else if(ui.screen==='flash'&&ui.F&&ui.F.q[ui.F.i]){const c=ui.F.q[ui.F.i];key='f'+ui.F.i+ui.F.flip;txt=ui.F.flip?'The answer is: '+c.a:c.q}
   else if(ui.screen==='score'&&ui.result){key='score'+ui.result.id;txt=ui.result.stars===3?'MashaAllah, perfect!':'Well done, '+kidName()+'!'}
@@ -1928,6 +1993,15 @@ function buildStep(s,st){const done=st.placed.length===s.target.length,built=st.
   ${done?`<div class="fb ok">MashaAllah! ${esc(s.tr)}: ${esc(s.mean)}</div>`:`<p class="small muted" style="text-align:center">${st.placed.length} of ${s.target.length}. Watch the letters hold hands as you add them.</p>`}
   <div class="btiles">${s.tiles.map((t,i)=>`<button class="btile ${st.used[i]?'used':''}" data-act="tile" data-i="${i}" ${st.used[i]||done?'disabled':''}><span>${t}</span>${s.names&&LNAME[t]?`<small>${esc(LNAME[t])}</small>`:''}</button>`).join('')}</div>`;
 }
+function signsStep(s,st){
+  return `<h2>${esc(s.prompt)}</h2><p class="muted small">Tap each sign to see what it tells you to do.</p><div class="costs">${QSIGNS.map((g,i)=>`<button class="cost ${st.open[i]?'open':''}" data-act="qsign" data-i="${i}"><small class="ck">${esc(g[1])}</small><span class="cg">${sgn(g)}</span><span class="cw">${g[3]}</span><span class="small">${st.open[i]?`<b>${esc(g[4])}</b><br>${esc(g[2])}`:'Tap me'}</span></button>`).join('')}</div>`;
+}
+function qreadStep(s,st){const n=s.words.length,done=st.k>=n;
+  return `<p class="small muted">Surah ${esc((HZDATA.find(x=>x[0]===s.s)||[])[1]||'')} · ayah ${s.a}</p><h2>${done?'MashaAllah! Now check with the reciter':'Tap each word as you read it'}</h2>
+  <div class="qline">${s.words.map((w,i)=>`<button class="qw ${i<st.k?'read':''} ${i===st.k?'next':''}" data-act="qword" data-i="${i}">${i===st.k?'<span class="qcar"><img src="img/brio-side.png" alt=""></span>':''}<span class="qa">${w}</span>${i<st.k&&s.tr[i]?`<small>${esc(s.tr[i])}</small>`:''}</button>`).join('')}<span class="qend">﴿${s.a}﴾</span></div>
+  ${done?`<p class="small" style="text-align:center">${esc(s.en)}</p>`:'<p class="small muted" style="text-align:center">Start on the right and go word by word. Stuck? Listen first, then try.</p>'}
+  <div class="row" style="justify-content:center"><button class="btn ${done?'gold':'ghost sm'}" data-act="ayPlay" data-ref="${s.s}:${s.a}">▶ ${done?'Listen and check':'Listen first'}</button>${done?`<button class="btn ghost sm" data-act="qagain">🔁 Read again</button>`:''}</div>`;
+}
 function worldScreen(){
   if(ui.world==='st')return library();
   if(ui.world==='aq')return aqIsland();
@@ -1969,7 +2043,8 @@ function prepStep(){const s=curStep();const st={};
   if(s.t==='tap')st.open={};
   if(s.t==='letters')st.open={};
   if(s.t==='road')st.p=0;
-  if(s.t==='forms')st.open={};
+  if(s.t==='forms'||s.t==='signs')st.open={};
+  if(s.t==='qread')st.k=0;
   if(s.t==='build'){st.placed=[];st.used={}}
   if(s.t==='sort'){st.items=shuffle(s.items);st.k=0;st.ans=null}
   if(s.t==='match'){st.left=shuffle(s.pairs.map((p,i)=>i));st.right=shuffle(s.pairs.map((p,i)=>i));st.sel=null;st.done={}}
@@ -1983,6 +2058,8 @@ function canNext(){const s=curStep(),st=ui.L.st;
   if(s.t==='letters')return Object.keys(st.open).length===s.set.length;
   if(s.t==='road')return st.p>=s.stops.length;
   if(s.t==='forms')return Object.keys(st.open).length===costumes(s.x).length;
+  if(s.t==='signs')return Object.keys(st.open).length===QSIGNS.length;
+  if(s.t==='qread')return st.k>=s.words.length;
   if(s.t==='build')return st.placed.length===s.target.length;
   if(s.t==='count'||s.t==='hayah')return st.c>=s.n;
   if(s.t==='story')return st.k>=s.slides.length-1;
@@ -2005,6 +2082,8 @@ function play(){
   else if(s.t==='road')body=roadStep(s,st);
   else if(s.t==='forms')body=formsStep(s,st);
   else if(s.t==='build')body=buildStep(s,st);
+  else if(s.t==='signs')body=signsStep(s,st);
+  else if(s.t==='qread')body=qreadStep(s,st);
   else if(s.t==='key')body=`<div class="key"><span class="lbl">Remember this</span><p>${fill(s.text)}</p></div>`;
   else if(s.t==='tap')body=`<h2>${esc(s.prompt)}</h2><div class="taps">${s.items.map((it,i)=>`<button class="tapit ${st.open[i]?'open':''}" data-act="tap" data-i="${i}"><span class="ic" aria-hidden="true">${it[0]}</span><b>${esc(it[1])}</b>${st.open[i]?`<span class="rev">${esc(s.reveal)}</span>`:''}</button>`).join('')}</div>`;
   else if(s.t==='letters')body=`<div class="letters">${s.set.map((x,i)=>`<button class="letter ${st.open[i]?'open':''}" data-act="letter" data-i="${i}"><span class="g">${x[0]}</span><b>${x[1]}${arVoice?' 🔊':''}</b>${PICW[x[0]]?`<span class="pw"><span class="pe">${PICW[x[0]][0]}</span><span class="pa">${PICW[x[0]][1]}</span></span>`:''}${st.open[i]?`<span class="small">${x[2]} · sounds like <b>${esc(x[3])}</b>${PICW[x[0]]?` · ${PICW[x[0]][2]}`:''}${kidLang()==='ml'&&LETML[x[0]]?`<br>${LETML[x[0]][0]} · ${LETML[x[0]][1]} = ${LETML[x[0]][2]}`:''}</span>`:'<span class="small muted">Tap me</span>'}</button>`).join('')}</div>`;
@@ -3298,6 +3377,9 @@ app.addEventListener('click',e=>{
    case 'quick':{const q=L.steps.filter(x=>x.t==='quiz');const extra=L.steps.filter(x=>x.t==='daddy');L.steps=[...q,...extra];L.i=0;L.quick=true;L.miss=0;prepStep();render();break;}
    case 'next':if(L.i<L.steps.length-1){L.i++;prepStep();render();window.scrollTo({top:0})}else finishLesson();break;
    case 'tap':st.open[b.dataset.i]=1;render();break;
+   case 'qsign':st.open[b.dataset.i]=1;render();break;
+   case 'qword':{const i=+b.dataset.i;if(i===st.k){st.k++;render()}else if(i>st.k)toast('Go word by word, starting on the right');break;}
+   case 'qagain':st.k=0;render();break;
    case 'push':{if(st.p>=s.stops.length)break;st.p++;st.anim=true;const o=s.stops[st.p-1];render();carGo();setTimeout(()=>sayAr(o.ar,o.snd),700);break;}
    case 'hear':{const o=s.stops[st.p-1];if(o)sayAr(o.ar,o.snd);break;}
    case 'costume':{const i=+b.dataset.i,c=costumes(s.x)[i];st.open[i]=1;render();if(c.w)sayAr(c.w[0],c.w[2]);else sayAr(s.x,s.name);break;}
