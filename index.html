@@ -1990,7 +1990,7 @@ function letterLand(){
 function roadLand(){
   const P=prog(ui.kid),n=RD.filter(l=>P.done[l.id]).length,now=RD.find(l=>unlocked(l)&&!P.done[l.id]),nm=arNameOf(ui.kid);
   return `<div class="topbar"><button class="back" data-act="home">← My garden</button></div>
-  <div class="world w-rd" style="min-height:auto"><span class="wicon">🚗</span><h1>Reading Road</h1><p>Every letter is a little car. Push it to the vowel stops, try on its costumes, then read real words and build your name. ${n} of ${RD.length} stops done.</p></div>
+  <div class="world w-rd" style="min-height:auto"><span class="wicon">🚗</span><h1>Reading Road</h1><p>Every letter is a little car. Drive it to the vowel stops, try on its costumes, then read real words and build your name. ${n} of ${RD.length} stops done.</p></div>
   <div class="rland">${RD.map(l=>{const un=unlocked(l),d=P.done[l.id],cur=l===now;
     const lock=!un?(l.need&&!P.done[l.need]?(l.need==='ar7'?'After all the letters':'After letter set '+l.need.slice(2)):'Finish the stop before'):'';
     return `<button class="rstop ${un?'':'off'} ${cur?'cur':''} ${d?'done':''}" ${un?`data-act="open" data-id="${l.id}"`:'disabled'} aria-label="${esc(l.title)}${d?', done':''}${un?'':', locked'}"><span class="rdot">${cur?'<img src="img/brio-side.png" alt="">':d?'✓':RDICON[l.kind]}</span><span class="tx"><b>${esc(l.title)}</b><span class="small muted">${esc(l.sub)}</span>${d?`<span class="stars">${starsTxt(d)}</span>`:un?'<span class="chip rose">Go!</span>':`<span class="chip plain">🔒 ${lock}</span>`}</span>${l.kind==='n'?(nm?`<span class="ar rar">${nm}</span>`:''):`<span class="ar rar">${l.ar}</span>`}</button>`}).join('')}
