@@ -659,6 +659,26 @@ th{font-size:.78rem;letter-spacing:.05em;text-transform:uppercase;color:var(--mu
 .qw.next{border-color:var(--gold);background:var(--surface)}
 .qcar{position:absolute;top:-22px;left:50%;transform:translateX(-50%)}.qcar img{width:44px;height:auto;display:block}
 .qend{font-family:var(--f-ar);font-size:1.5rem;color:var(--gold);align-self:center}
+.rroad{touch-action:none;user-select:none;-webkit-user-select:none;overflow:visible}
+.rcar{cursor:grab}.rcar.drag{cursor:grabbing}.rcar img{pointer-events:none}
+.rcar.drag img{animation:rumble .16s linear infinite}
+@keyframes rumble{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px) rotate(-.6deg)}}
+.rcar.drag::after{content:'';position:absolute;right:-10px;bottom:6px;width:16px;height:10px;border-radius:50%;background:rgba(170,160,150,.7);animation:puff .35s ease-out infinite}
+@keyframes puff{from{opacity:.8;transform:scale(.5)}to{opacity:0;transform:translateX(16px) scale(1.5)}}
+.rguide{position:absolute;top:127px;height:6px;border-radius:3px;background:repeating-linear-gradient(to left,var(--gold) 0 8px,transparent 8px 14px);animation:guide .8s linear infinite;z-index:1}
+@keyframes guide{to{background-position:-14px 0}}
+.rsig.arrive .rsg{animation:pop .7s ease-out;box-shadow:0 0 0 6px rgba(201,143,34,.35)}
+@keyframes pop{0%{transform:scale(1)}35%{transform:scale(1.4) rotate(-6deg)}70%{transform:scale(.95)}100%{transform:scale(1)}}
+.rbadge.new{animation:drop .6s cubic-bezier(.3,1.6,.5,1)}
+@keyframes drop{from{transform:translateY(-26px) scale(1.7);opacity:0}}
+.rburst{position:absolute;top:30px;transform:translateX(50%);width:0;height:0;z-index:4;pointer-events:none}
+.rburst i{position:absolute;left:-10px;top:-10px;font-style:normal;font-size:18px;animation:burst .9s ease-out forwards}
+.rburst.big i{font-size:24px;animation-duration:1.3s}
+@keyframes burst{from{transform:rotate(var(--a)) translateY(0) scale(.3);opacity:1}to{transform:rotate(var(--a)) translateY(calc(-1*var(--d))) scale(1);opacity:0}}
+.rhint{text-align:center;font:700 1.05rem var(--f-display);color:var(--rose);margin:-6px 0 0;animation:nudge 1.1s ease-in-out infinite}
+.rhint.still{animation:none;color:var(--green)}
+@keyframes nudge{50%{transform:translateX(-8px)}}
+@media (prefers-reduced-motion:reduce){.rcar.drag img,.rcar.drag::after,.rguide,.rhint,.rburst i,.rsig.arrive .rsg,.rbadge.new{animation:none}}
 </style>
 
 <div id="app" aria-live="polite"></div>
@@ -873,9 +893,9 @@ const RWORDS=[
 function arNameOf(k){const K=S.kids[k]||{};if(K.arName)return K.arName;if(/^ina+ya+h?$/i.test((K.name||'').trim()))return 'عناية';return ''}
 const LNAME=Object.fromEntries(LETTERS.map(x=>[x[0],x[1]]));Object.assign(LNAME,{'ة':'Taa marbuta','أ':'Alif with hamza','إ':'Alif with hamza','آ':'Alif madda','ى':'Alif maqsura','ء':'Hamza','ؤ':'Waaw with hamza','ئ':'Yaa with hamza'});
 function vowelSteps(set,i){
-  const steps=[{t:'say',text:i===0?`Welcome to the Reading Road, {name}! Every letter is a little car. Push it along the road. At each stop it picks up a vowel sign, and the letter starts to talk!`:`More letter cars, {name}! Push each one along the road and read the sound at every stop.`}];
+  const steps=[{t:'say',text:i===0?`Welcome to the Reading Road, {name}! Every letter is a little car. Drag it along the road with your finger. At each stop it picks up a vowel sign, and the letter starts to talk!`:`More letter cars, {name}! Drive each one along the road and read the sound at every stop.`}];
   if(i===0)steps.push({t:'key',text:'Fatha is a little line on top: it says "a". Kasra is a little line underneath: it says "i". Damma is a little curl on top: it says "u".'});
-  set.forEach(x=>steps.push({t:'road',prompt:`Push the ${x[1]} car along the road.`,car:x[0],name:x[1],note:x[0]==='ا'?'Alif needs a little helper called hamza ( ء ) to carry its vowel.':'',
+  set.forEach(x=>steps.push({t:'road',prompt:`Drive the ${x[1]} car along the road.`,car:x[0],name:x[1],note:x[0]==='ا'?'Alif needs a little helper called hamza ( ء ) to carry its vowel.':'',
     stops:HARAKAT.map((h,j)=>({sign:'◌'+h[0],name:h[1],car:syl(x[0],j),eq:`${x[0]==='ا'?'أ':x[0]} + ◌${h[0]} = ${syl(x[0],j)}`,snd:snd(x[0],j),ar:syl(x[0],j),why:`${h[1]} is ${h[3]}.`}))}));
   const qs=[];
   set.forEach(x=>{const a=Math.floor(Math.random()*3),b=(a+1+Math.floor(Math.random()*2))%3;
@@ -896,7 +916,7 @@ function costumeSteps(set,i,pool){
   steps.push({t:'quiz',qs:shuffle(qs),grid:true});return steps;
 }
 function wordSteps(R,i){
-  const steps=[{t:'say',text:R.intro||(i===0?`Now the cars join up to make real words, {name}! Push the car from one sound to the next, then read the whole word.`:`More words for you to read, {name}!`)}];if(R.key)steps.push({t:'key',text:R.key});
+  const steps=[{t:'say',text:R.intro||(i===0?`Now the cars join up to make real words, {name}! Drive the car from one sound to the next, then read the whole word.`:`More words for you to read, {name}!`)}];if(R.key)steps.push({t:'key',text:R.key});
   const sn=w=>Array.isArray(w[2])?w[2]:w[2].split('-');
   R.w.forEach(w=>steps.push({t:'road',prompt:`Read the word ${w[3]}`,word:w[0],
     stops:[...w[1].map((s,j)=>({sign:s,name:'Sound '+(j+1),car:s,eq:s,snd:sn(w)[j],ar:s,a:w[1].slice(0,j).join('').length,b:w[1].slice(0,j+1).join('').length})),{sign:'🏁',name:'Read it!',car:w[0],eq:w[0],snd:w[3],ar:w[0],a:0,b:w[0].length,mean:w[4]}]}));
@@ -929,7 +949,7 @@ function longSteps(letters,i){
   const L=letters.map(c=>LETTERS.find(x=>x[0]===c));
   const steps=[{t:'say',text:i===0?`Now the cars get helpers, {name}! Alif, Yaa and Waaw ride behind a letter and stretch its sound: ba becomes baa. Hold the sound for two counts, like a car going slowly.`:`More stretchy sounds, {name}! Remember: hold them for two counts.`},
    {t:'key',text:'Fatha + Alif says a long "aa": بَا. Kasra + Yaa says a long "ee": بِي. Damma + Waaw says a long "oo": بُو.'}];
-  L.forEach(x=>steps.push({t:'road',prompt:`Push the ${x[1]} car. It picks up a helper letter at each stop.`,car:x[0],name:x[1],note:x[0]==='ل'?'When Laam holds hands with Alif, they make a special shape: لَا (laa).':'',
+  L.forEach(x=>steps.push({t:'road',prompt:`Drive the ${x[1]} car. It picks up a helper letter at each stop.`,car:x[0],name:x[1],note:x[0]==='ل'?'When Laam holds hands with Alif, they make a special shape: لَا (laa).':'',
     stops:MADD.map((m,j)=>({sign:'◌'+m[1]+m[0],name:['Alif','Yaa','Waaw'][j],car:x[0]+m[1]+m[0],eq:`${x[0]+m[1]} + ${m[0]} = ${x[0]+m[1]+m[0]}`,snd:LSND[x[0]]+m[2],ar:x[0]+m[1]+m[0],why:`Stretch it: ${LSND[x[0]]+m[2]}, for two counts.`}))}));
   const qs=[];
   L.forEach(x=>{const j=Math.floor(Math.random()*3),m=MADD[j],k=(j+1)%3;
@@ -941,7 +961,7 @@ function tanweenSteps(){
   const T=[['ً','Fathatan','an'],['ٍ','Kasratan','in'],['ٌ','Dammatan','un']],L=['ب','د','ر','ن'].map(c=>LETTERS.find(x=>x[0]===c));
   const steps=[{t:'say',text:`Double vowels, {name}! When a vowel sign is written twice, the letter says its vowel and then a little "n". It is called tanween.`},
    {t:'key',text:'Two fathas say "an": بً. Two kasras say "in": بٍ. Two dammas say "un": بٌ. Two fathas usually come with an extra Alif that you do not read: بًا is still "ban".'}];
-  L.forEach(x=>steps.push({t:'road',prompt:`Push the ${x[1]} car to the double vowel stops.`,car:x[0],name:x[1],stops:T.map(t=>({sign:'◌'+t[0],name:t[1],car:x[0]+t[0],eq:`${x[0]} + ◌${t[0]} = ${x[0]+t[0]}`,snd:LSND[x[0]]+t[2],ar:x[0]+t[0],why:`${t[1]}: ${LSND[x[0]]}, then a little n.`}))}));
+  L.forEach(x=>steps.push({t:'road',prompt:`Drive the ${x[1]} car to the double vowel stops.`,car:x[0],name:x[1],stops:T.map(t=>({sign:'◌'+t[0],name:t[1],car:x[0]+t[0],eq:`${x[0]} + ◌${t[0]} = ${x[0]+t[0]}`,snd:LSND[x[0]]+t[2],ar:x[0]+t[0],why:`${t[1]}: ${LSND[x[0]]}, then a little n.`}))}));
   steps.push({t:'road',prompt:'Read a word from Surah al-Ikhlas: ahadun',word:'أَحَدٌ',stops:[{sign:'أَ',name:'Sound 1',car:'أَ',eq:'أَ',snd:'a',ar:'أَ',a:0,b:2},{sign:'حَ',name:'Sound 2',car:'حَ',eq:'حَ',snd:'ḥa',ar:'حَ',a:2,b:4},{sign:'دٌ',name:'Sound 3',car:'دٌ',eq:'دٌ',snd:'dun',ar:'دٌ',a:4,b:6},{sign:'🏁',name:'Read it!',car:'أَحَدٌ',eq:'أَحَدٌ',snd:'aḥadun',ar:'أَحَدٌ',a:0,b:6,mean:'One. Allah is One (Surah al-Ikhlas 112:1).'}]});
   const qs=[];L.forEach(x=>{const j=Math.floor(Math.random()*3);qs.push({q:'What does this say?',big:x[0]+T[j][0],o:[LSND[x[0]]+T[j][2],LSND[x[0]]+HARAKAT[j][2],LSND[x[0]]+T[(j+1)%3][2]],why:`Double ${HARAKAT[j][1].toLowerCase()} says ${LSND[x[0]]+T[j][2]}.`})});
   qs.push({q:'What does أَحَدٌ say?',o:['aḥadun','aḥada','aḥidu'],why:'أَ a, حَ ḥa, دٌ dun: aḥadun, one.'});
@@ -1947,17 +1967,19 @@ function roadLand(){
 }
 const roadPos=(i,n)=>10+78*i/n;
 function roadStep(s,st){
-  const n=s.stops.length,p=st.p,o=p?s.stops[p-1]:null,fin=p>=n,to=roadPos(p,n),from=st.anim?roadPos(p-1,n):to;st.anim=false;
-  const signs=s.stops.map((x,i)=>`<div class="rsig ${p>i?'on':''}" style="right:${roadPos(i+1,n)}%"><span class="rsg ar">${x.sign}</span><small>${esc(x.name)}</small></div>`).join('');
+  const n=s.stops.length,p=st.p,o=p?s.stops[p-1]:null,fin=p>=n,to=roadPos(p,n),from=st.anim?roadPos(p-1,n):to,burst=st.burst;st.anim=false;st.burst=null;
+  const signs=s.stops.map((x,i)=>`<div class="rsig ${p>i?'on':''} ${burst===i+1?'arrive':''}" style="right:${roadPos(i+1,n)}%"><span class="rsg ar">${x.sign}</span><small>${esc(x.name)}</small></div>`).join('');
   const label=o?o.car:(s.car||'');
   let info;
-  if(!o)info=`<p class="say">${esc(s.prompt)}</p>${s.note?`<p class="small muted">${esc(s.note)}</p>`:''}<div class="bigar">${s.word||s.car}</div><p class="small muted" style="text-align:center">Arabic goes from right to left, so the car drives that way too. Tap Push!</p>`;
+  if(!o)info=`<p class="say">${esc(s.prompt)}</p>${s.note?`<p class="small muted">${esc(s.note)}</p>`:''}<div class="bigar">${s.word||s.car}</div><p class="small muted" style="text-align:center">Arabic goes from right to left, so the car drives that way too. Drag the car with your finger!</p>`;
   else if(s.word)info=`<div class="bigar rword">${hlWord(s.word,o.a,o.b)}</div><p class="rsnd">${o.mean?'':'says '}<b>${esc(o.snd)}</b></p>${o.mean?`<p class="fb ok" style="text-align:center">It means: ${esc(o.mean)}</p>`:''}`;
   else info=`<div class="bigar">${o.eq}</div><p class="rsnd">says <b>${esc(o.snd)}</b></p>${vhint(o.snd)?`<p class="small" style="text-align:center;margin:0"><b>${esc(vhint(o.snd))}</b></p>`:''}<p class="small muted" style="text-align:center">${esc(o.why)}</p>`;
-  return `<div class="rroad"><div class="rlane"></div>${signs}<div class="rgar" style="right:${roadPos(0,n)}%">🚦</div>
-   <div class="rcar" style="right:${from}%" data-to="${to}">${label?`<span class="rbadge">${label}</span>`:''}<img src="img/brio-side.png" alt="A little car carrying the letter"></div></div>
-   <div class="card stage rinfo">${info}<div class="row" style="justify-content:center">${o?'<button class="btn ghost sm" data-act="hear">🔊 Hear it</button>':''}${fin?'<span class="chip rose">🏁 You made it! Tap Next</span>':`<button class="btn gold" data-act="push">${p?'Push to the next stop ⬅':'Push the car ⬅'}</button>`}</div></div>`;
+  return `<div class="rroad"><div class="rlane"></div>${signs}<div class="rgar" style="right:${roadPos(0,n)}%">🚦</div>${!fin&&!st.wait?`<div class="rguide" style="right:${to}%;width:${roadPos(p+1,n)-to}%"></div>`:''}${burst?`<div class="rburst ${burst===n?'big':''}" style="right:${roadPos(burst,n)}%">${Array.from({length:burst===n?14:9},(_,i)=>`<i style="--a:${Math.round(i*360/(burst===n?14:9))}deg;--d:${burst===n?80:58}px">${['✨','⭐','🌟','💛'][i%4]}</i>`).join('')}</div>`:''}
+   <div class="rcar" style="right:${from}%" data-to="${to}">${label?`<span class="rbadge ${burst?'new':''}">${label}</span>`:''}<img src="img/brio-side.png" alt="A little car carrying the letter" draggable="false"></div></div>
+   <p class="rhint ${fin||st.wait?'still':''}">${fin?'🏁 You made it!':st.wait?'🔊 Say it out loud!':p?'Drag the car ⬅ to the next stop':'Drag the car ⬅ with your finger'}</p>
+   <div class="card stage rinfo">${info}<div class="row" style="justify-content:center">${o?'<button class="btn ghost sm" data-act="hear">🔊 Hear it</button>':''}${fin?'<span class="chip rose">🏁 You made it! Tap Next</span>':`<button class="btn ghost sm" data-act="push" ${st.wait?'disabled':''}>or tap to drive ⬅</button>`}</div></div>`;
 }
+function roadArrive(viaPush){const L=ui.L,st=L.st,s=curStep();if(!s||s.t!=='road'||st.wait||st.p>=s.stops.length)return;st.p++;const o=s.stops[st.p-1],last=st.p>=s.stops.length;st.burst=st.p;st.wait=!last;st.anim=!!viaPush;render();if(viaPush)carGo();try{navigator.vibrate&&navigator.vibrate(last?[40,60,40,60,80]:35)}catch(e){}setTimeout(()=>sayAr(o.ar,o.snd),viaPush?700:200);if(!last)setTimeout(()=>{if(ui.L===L&&L.st===st&&st.wait){st.wait=false;render()}},viaPush?1900:1400)}
 function carGo(){const c=document.querySelector('.rcar[data-to]');if(!c)return;void c.offsetWidth;requestAnimationFrame(()=>requestAnimationFrame(()=>{c.style.right=c.dataset.to+'%'}))}
 function formsStep(s,st){const cs=costumes(s.x),shy=cs.length===2;
   return `<h2>${esc(s.prompt)}</h2><p class="muted small">${shy?`${esc(s.name)} is a shy letter. It holds hands with the letter before it, but never with the letter after it. So it has just two costumes.`:'Tap each costume. In each word, the letter is shown in gold.'}</p>
@@ -3296,6 +3318,17 @@ function bundlesSection(){
 }
 
 /* ===================== EVENTS ===================== */
+/* Reading Road: drag the letter car with a finger. It can only go as far as the next stop, rolls back if let go early, and waits at each stop while the sound plays. */
+let RDRAG=null;
+app.addEventListener('pointerdown',e=>{const road=e.target.closest('.rroad');if(!road||!ui.L||ui.screen!=='play')return;const s=curStep(),st=ui.L.st;if(!s||s.t!=='road'||st.wait||st.p>=s.stops.length)return;
+  const car=road.querySelector('.rcar'),r=road.getBoundingClientRect(),n=s.stops.length,at=roadPos(st.p,n),pct=(r.right-e.clientX)/r.width*100;
+  if(!e.target.closest('.rcar')&&Math.abs(pct-at)>16)return;
+  RDRAG={road,car,st,n,r,id:e.pointerId,a:at,b:roadPos(st.p+1,n)};car.style.transition='none';car.classList.add('drag');try{road.setPointerCapture(e.pointerId)}catch(x){}e.preventDefault()});
+app.addEventListener('pointermove',e=>{const D=RDRAG;if(!D||e.pointerId!==D.id)return;e.preventDefault();
+  const pct=Math.max(D.a,Math.min(D.b,(D.r.right-e.clientX)/D.r.width*100));D.car.style.right=pct+'%';
+  if(pct>=D.b-2){RDRAG=null;D.car.classList.remove('drag');roadArrive(false)}});
+function rdEnd(e){const D=RDRAG;if(!D||(e&&e.pointerId!==D.id))return;RDRAG=null;D.car.classList.remove('drag');D.car.style.transition='';D.car.style.right=D.a+'%'}
+app.addEventListener('pointerup',rdEnd);app.addEventListener('pointercancel',rdEnd);
 app.addEventListener('click',e=>{
   const b=e.target.closest('[data-act]');if(!b||b.disabled)return;
   const a=b.dataset.act,id=b.dataset.id;
@@ -3355,7 +3388,7 @@ app.addEventListener('click',e=>{
    case 'qsign':st.open[b.dataset.i]=1;render();break;
    case 'qword':{const i=+b.dataset.i;if(i===st.k){st.k++;render()}else if(i>st.k)toast('Go word by word, starting on the right');break;}
    case 'qagain':st.k=0;render();break;
-   case 'push':{if(st.p>=s.stops.length)break;st.p++;st.anim=true;const o=s.stops[st.p-1];render();carGo();setTimeout(()=>sayAr(o.ar,o.snd),700);break;}
+   case 'push':roadArrive(true);break;
    case 'hear':{const o=s.stops[st.p-1];if(o)sayAr(o.ar,o.snd);break;}
    case 'costume':{const i=+b.dataset.i,c=costumes(s.x)[i];st.open[i]=1;render();if(c.w)sayAr(c.w[0],c.w[2]);else sayAr(s.x,s.name);break;}
    case 'tile':{const i=+b.dataset.i,want=s.target[st.placed.length];if(st.used[i])break;if(s.tiles[i]===want){st.used[i]=1;st.placed.push(i);sayAr(s.tiles[i],s.names?LNAME[s.tiles[i]]:'');if(st.placed.length===s.target.length)setTimeout(()=>sayAr(s.target.join(''),s.tr),900)}else{L.miss++;toast('Not that one. Look again!')}render();break;}
