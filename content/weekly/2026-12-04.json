@@ -1,0 +1,624 @@
+{
+  "id": "w-2026-12-04",
+  "title": "Week of 4 December 2026",
+  "notes": "New: the story of Prophet Shu'ayb, alayhis salaam (the next Prophet in order without a story), 21 gems on honesty, fair trade, keeping trusts and not being unfair, and 10 Jumu'ah quiz questions. Sources: the Qur'an (Surah al-A'raf 7:85, 7:89, 7:93; Hud 11:84-88, 11:94; al-'Ankabut 29:36; ash-Shu'ara 26:182) and Sahih al-Bukhari and Sahih Muslim. In this run abdurrahman.org's children's page loaded but has no Shu'ayb material, so the story is written from the Qur'an. Every ayah's Arabic was checked letter by letter against the Tanzil mushaf text, and every hadith number was checked on sunnah.com (Muslim 2379 and 2577 through search listings, as those pages would not open). Please read carefully: the story stays with what the Qur'an says and leaves out the punishment details (the earthquake in 7:91, the blast in 11:94 and the day of the cloud in 26:189), saying only that those who kept doing wrong were punished. It does not say that Shu'ayb was the old father in Madyan from the Musa story, because the Qur'an does not name him. Slide 4 uses a made-up example (a bag of dates) to explain cheating, clearly worded as 'imagine'. Slide 6 paraphrases the people's mocking words from 11:87 without Arabic. Gem 15 (26:182) is from Surah ash-Shu'ara, where the people are called the companions of the thicket; most scholars say they are the people of Madyan, but the gem only says 'his people'.",
+  "stories": [
+    {
+      "id": "st-shuayb",
+      "pid": "shuayb",
+      "title": "Prophet Shu'ayb and the honest scales",
+      "ar": "شُعَيْب عَلَيْهِ السَّلَام",
+      "sub": "Be honest and fair, and always give people their full right",
+      "slides": [
+        {
+          "sc": {
+            "label": "Sunrise over a small town among palm trees and sand hills",
+            "sky": [
+              "#F7C9A8",
+              "#FDEBD9"
+            ],
+            "sun": [
+              330,
+              70,
+              22
+            ],
+            "town": {},
+            "palms": [
+              [
+                60,
+                0.9
+              ],
+              [
+                110,
+                0.75
+              ]
+            ],
+            "dunes": [
+              "#B88A5A",
+              "#A67848",
+              "#946639"
+            ]
+          },
+          "text": "Long ago there was a town called Madyan. Allah sent its people a Prophet from among them: their brother Shu'ayb, alayhis salaam.",
+          "ay": {
+            "ar": "وَإِلَىٰ مَدْيَنَ أَخَاهُمْ شُعَيْبًا",
+            "en": "And to Madyan, (We sent) their brother Shu'ayb.",
+            "ref": "Surah al-A'raf 7:85"
+          }
+        },
+        {
+          "sc": {
+            "label": "A starry night sky over the town with lit windows",
+            "sky": [
+              "#0E1A2E",
+              "#1E3150"
+            ],
+            "stars": true,
+            "moon": true,
+            "town": {
+              "lit": true
+            },
+            "dunes": [
+              "#B88A5A",
+              "#A67848",
+              "#946639"
+            ]
+          },
+          "text": "Like every Prophet, Shu'ayb, alayhis salaam, first called his people to worship Allah alone.",
+          "ay": {
+            "ar": "قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنْ إِلَٰهٍ غَيْرُهُ",
+            "en": "He said: O my people, worship Allah. You have no god other than Him.",
+            "ref": "Surah Hud 11:84"
+          }
+        },
+        {
+          "sc": {
+            "label": "A busy market town in the bright midday sun",
+            "sky": [
+              "#9FD0EE",
+              "#E6F4FB"
+            ],
+            "sun": [
+              80,
+              55,
+              20
+            ],
+            "town": {},
+            "palms": [
+              [
+                330,
+                1
+              ]
+            ],
+            "dunes": [
+              "#B88A5A",
+              "#A67848",
+              "#946639"
+            ]
+          },
+          "text": "Allah had given the people of Madyan many good things. But many of them cheated. When they sold things, they measured and weighed out less than they should.",
+          "ay": {
+            "ar": "وَلَا تَنْقُصُوا الْمِكْيَالَ وَالْمِيزَانَ إِنِّي أَرَاكُمْ بِخَيْرٍ",
+            "en": "Do not give short measure and weight. I see you are living with plenty.",
+            "ref": "Surah Hud 11:84"
+          }
+        },
+        {
+          "sc": {
+            "label": "Palm trees in the warm sun beside green sand hills",
+            "sky": [
+              "#FCE3B0",
+              "#FFF4DC"
+            ],
+            "sun": [
+              300,
+              60,
+              24
+            ],
+            "palms": [
+              [
+                90,
+                1
+              ],
+              [
+                170,
+                0.85
+              ],
+              [
+                250,
+                0.95
+              ]
+            ],
+            "dunes": [
+              "#C9D89A",
+              "#AFC97E",
+              "#97B868"
+            ]
+          },
+          "text": "Imagine paying for a full bag of dates, but the seller secretly gives you less. That is not fair! Shu'ayb, alayhis salaam, told his people:",
+          "ay": {
+            "ar": "وَيَا قَوْمِ أَوْفُوا الْمِكْيَالَ وَالْمِيزَانَ بِالْقِسْطِ",
+            "en": "And O my people, give full measure and full weight, fairly.",
+            "ref": "Surah Hud 11:85"
+          }
+        },
+        {
+          "sc": {
+            "label": "A spring of fresh water in a green garden",
+            "sky": [
+              "#A8D8EA",
+              "#E8F6FA"
+            ],
+            "sun": [
+              70,
+              50,
+              18
+            ],
+            "garden": true,
+            "water": true,
+            "flowers": true,
+            "dunes": [
+              "#C9D89A",
+              "#AFC97E",
+              "#97B868"
+            ]
+          },
+          "text": "He taught them that honest, halal earnings are better for them than money taken by cheating, even if it looks like less.",
+          "ay": {
+            "ar": "بَقِيَّتُ اللَّهِ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ",
+            "en": "What Allah leaves for you (of halal earnings) is better for you, if you are believers.",
+            "ref": "Surah Hud 11:86"
+          }
+        },
+        {
+          "sc": {
+            "label": "Grey clouds over the town and the sand hills",
+            "sky": [
+              "#8C93A3",
+              "#C9CDD6"
+            ],
+            "cloud": [
+              120,
+              45,
+              1.1,
+              "#B7BCC8"
+            ],
+            "town": {},
+            "dunes": [
+              "#B9A78E",
+              "#A8957B",
+              "#97836A"
+            ]
+          },
+          "text": "But the people made fun of him. They said to Shu'ayb, alayhis salaam: Does your prayer tell you that we must leave what our fathers worshipped, and stop doing what we like with our money? (Surah Hud 11:87)"
+        },
+        {
+          "sc": {
+            "label": "A calm evening sky over quiet sand hills",
+            "sky": [
+              "#E9A97A",
+              "#F8D9BC"
+            ],
+            "sun": [
+              200,
+              175,
+              26
+            ],
+            "sunC": "#F6B26B",
+            "dunes": [
+              "#B88A5A",
+              "#A67848",
+              "#946639"
+            ]
+          },
+          "text": "Shu'ayb, alayhis salaam, answered gently. He did himself what he asked them to do. He said he only wanted to put things right as much as he could, and that his success came only from Allah.",
+          "ay": {
+            "ar": "إِنْ أُرِيدُ إِلَّا الْإِصْلَاحَ مَا اسْتَطَعْتُ وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+            "en": "I only want to put things right, as much as I can. My success is only from Allah. On Him I rely, and to Him I turn.",
+            "ref": "Surah Hud 11:88"
+          }
+        },
+        {
+          "sc": {
+            "label": "Wind blowing across dark mountains under a stormy sky",
+            "sky": [
+              "#4A5163",
+              "#8A90A0"
+            ],
+            "wind": true,
+            "mountains": {
+              "c": "#8E7A6A",
+              "d": "#6E5C4E"
+            },
+            "dunes": [
+              "#9C8A74",
+              "#8B7963",
+              "#7A6852"
+            ]
+          },
+          "text": "The proud leaders of Madyan still would not listen. They said they would drive Shu'ayb and the believers out of their town. Shu'ayb, alayhis salaam, turned to Allah and made dua:",
+          "ay": {
+            "ar": "رَبَّنَا افْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّ وَأَنْتَ خَيْرُ الْفَاتِحِينَ",
+            "en": "Our Lord, judge between us and our people with the truth, and You are the best of judges.",
+            "ref": "Surah al-A'raf 7:89"
+          }
+        },
+        {
+          "sc": {
+            "label": "A peaceful oasis with palm trees and water at dawn",
+            "sky": [
+              "#F7C9A8",
+              "#FDEBD9"
+            ],
+            "sun": [
+              80,
+              150,
+              22
+            ],
+            "palms": [
+              [
+                120,
+                1
+              ],
+              [
+                290,
+                0.85
+              ],
+              [
+                330,
+                1.05
+              ]
+            ],
+            "water": true,
+            "dunes": [
+              "#C9D89A",
+              "#AFC97E",
+              "#97B868"
+            ]
+          },
+          "text": "Then Allah's command came. Allah saved Shu'ayb, alayhis salaam, and the believers by His mercy, and the people who kept on doing wrong were punished.",
+          "ay": {
+            "ar": "وَلَمَّا جَاءَ أَمْرُنَا نَجَّيْنَا شُعَيْبًا وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِنَّا",
+            "en": "And when Our command came, We saved Shu'ayb and those who believed with him, by mercy from Us.",
+            "ref": "Surah Hud 11:94"
+          }
+        },
+        {
+          "sc": {
+            "label": "Empty, quiet houses under a dark night sky",
+            "sky": [
+              "#141C2E",
+              "#2A3550"
+            ],
+            "stars": true,
+            "town": {},
+            "dark": true,
+            "dunes": [
+              "#B88A5A",
+              "#A67848",
+              "#946639"
+            ]
+          },
+          "text": "Shu'ayb, alayhis salaam, said that he had passed on the messages of his Lord to them and had given them good, sincere advice.",
+          "ay": {
+            "ar": "يَا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسَالَاتِ رَبِّي وَنَصَحْتُ لَكُمْ",
+            "en": "O my people, I passed on to you the messages of my Lord, and I gave you sincere advice.",
+            "ref": "Surah al-A'raf 7:93"
+          }
+        },
+        {
+          "sc": {
+            "label": "A glowing lantern beside an open Qur'an",
+            "sky": [
+              "#1E2A4A",
+              "#3D4E7A"
+            ],
+            "stars": true,
+            "lantern": [
+              90,
+              104
+            ],
+            "book": true,
+            "dunes": [
+              "#B88A5A",
+              "#A67848",
+              "#946639"
+            ]
+          },
+          "text": "What do we learn? Be honest when you share, buy or sell, and give people their full right, never less. Do yourself what you tell others to do. And remember that our success comes only from Allah."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which town was Prophet Shu'ayb sent to?",
+          "o": [
+            "Madyan",
+            "Makkah",
+            "Egypt"
+          ],
+          "why": "Allah says: And to Madyan, (We sent) their brother Shu'ayb (Surah al-A'raf 7:85)."
+        },
+        {
+          "q": "What were many people of Madyan doing wrong?",
+          "o": [
+            "Giving less in measure and weight",
+            "Planting too many palm trees",
+            "Building tall pillars"
+          ],
+          "why": "Shu'ayb told them: Do not give short measure and weight (Surah Hud 11:84)."
+        },
+        {
+          "q": "What did Shu'ayb tell them to do?",
+          "o": [
+            "Give full measure and weight, fairly",
+            "Keep the best things for themselves",
+            "Stop selling anything"
+          ],
+          "why": "He said: O my people, give full measure and full weight, fairly (Surah Hud 11:85)."
+        },
+        {
+          "q": "Who did Allah save?",
+          "o": [
+            "Shu'ayb and the believers",
+            "Only the rich traders",
+            "Nobody"
+          ],
+          "why": "Allah saved Shu'ayb and those who believed with him, by His mercy (Surah Hud 11:94)."
+        }
+      ]
+    }
+  ],
+  "gems": [
+    {
+      "id": "w-2026-12-04-g1",
+      "kind": "Ayah",
+      "pic": "⚖️",
+      "text": "Give full measure when you measure, and weigh with a straight, fair scale. Allah says that is better and best in the end.",
+      "src": "Surah al-Isra 17:35",
+      "ar": "وَأَوْفُوا الْكَيْلَ إِذَا كِلْتُمْ وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ"
+    },
+    {
+      "id": "w-2026-12-04-g2",
+      "kind": "Ayah",
+      "pic": "🔐",
+      "text": "Allah commands you to give back the things you were trusted with to their owners.",
+      "src": "Surah an-Nisa 4:58",
+      "ar": "إِنَّ اللَّهَ يَأْمُرُكُمْ أَنْ تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا"
+    },
+    {
+      "id": "w-2026-12-04-g3",
+      "kind": "Ayah",
+      "pic": "🌿",
+      "text": "Allah commands us to be fair and to do good.",
+      "src": "Surah an-Nahl 16:90",
+      "ar": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ"
+    },
+    {
+      "id": "w-2026-12-04-g4",
+      "kind": "Ayah",
+      "pic": "🧭",
+      "text": "Be fair, even with people you do not like. Being fair is closer to taqwa.",
+      "src": "Surah al-Ma'idah 5:8",
+      "ar": "اعْدِلُوا هُوَ أَقْرَبُ لِلتَّقْوَىٰ"
+    },
+    {
+      "id": "w-2026-12-04-g5",
+      "kind": "Ayah",
+      "pic": "💖",
+      "text": "Allah loves the people who are fair.",
+      "src": "Surah al-Hujurat 49:9",
+      "ar": "إِنَّ اللَّهَ يُحِبُّ الْمُقْسِطِينَ"
+    },
+    {
+      "id": "w-2026-12-04-g6",
+      "kind": "Ayah",
+      "pic": "💬",
+      "text": "O you who believe, why do you say things that you do not do? Let what we do match what we say.",
+      "src": "Surah as-Saff 61:2",
+      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لِمَ تَقُولُونَ مَا لَا تَفْعَلُونَ"
+    },
+    {
+      "id": "w-2026-12-04-g7",
+      "kind": "Hadith",
+      "pic": "🌾",
+      "text": "In the market, the Prophet ﷺ found a pile of food that was wet underneath. He said the wet part should be on top where people can see it, and: Whoever cheats is not from me.",
+      "src": "Sahih Muslim 102",
+      "ar": "مَنْ غَشَّ فَلَيْسَ مِنِّي"
+    },
+    {
+      "id": "w-2026-12-04-g8",
+      "kind": "Hadith",
+      "pic": "🛒",
+      "text": "When a buyer and a seller tell the truth and explain everything clearly, their sale is blessed. If they hide things and lie, the blessing is wiped away.",
+      "src": "Sahih al-Bukhari 2079, Sahih Muslim 1532"
+    },
+    {
+      "id": "w-2026-12-04-g9",
+      "kind": "Hadith",
+      "pic": "🍃",
+      "text": "May Allah have mercy on a person who is kind and easy-going when he sells, when he buys, and when he asks for what is owed to him.",
+      "src": "Sahih al-Bukhari 2076"
+    },
+    {
+      "id": "w-2026-12-04-g10",
+      "kind": "Hadith",
+      "pic": "🔑",
+      "text": "The Prophet ﷺ warned about three bad habits: lying when you speak, breaking a promise, and not keeping a trust. A believer stays far away from them.",
+      "src": "Sahih al-Bukhari 33, Sahih Muslim 59"
+    },
+    {
+      "id": "w-2026-12-04-g11",
+      "kind": "Hadith",
+      "pic": "🌑",
+      "text": "Being unfair to others will be darkness on the Day of Judgement.",
+      "src": "Sahih al-Bukhari 2447, Sahih Muslim 2579",
+      "ar": "الظُّلْمُ ظُلُمَاتٌ يَوْمَ الْقِيَامَةِ"
+    },
+    {
+      "id": "w-2026-12-04-g12",
+      "kind": "Hadith",
+      "pic": "🧡",
+      "text": "A Muslim is the brother of a Muslim. He is not unfair to him, and he does not let him down.",
+      "src": "Sahih al-Bukhari 2442, Sahih Muslim 2580"
+    },
+    {
+      "id": "w-2026-12-04-g13",
+      "kind": "Hadith",
+      "pic": "✨",
+      "text": "Allah says: O My servants, I have made being unfair forbidden for Myself, and I have made it forbidden between you, so do not be unfair to one another.",
+      "src": "Sahih Muslim 2577"
+    },
+    {
+      "id": "w-2026-12-04-g14",
+      "kind": "Prophets",
+      "pic": "🏜️",
+      "text": "Prophet Shu'ayb, alayhis salaam, told the people of Madyan: Worship Allah, hope for the Last Day, and do not spread trouble on the earth.",
+      "src": "Surah al-'Ankabut 29:36"
+    },
+    {
+      "id": "w-2026-12-04-g15",
+      "kind": "Prophets",
+      "pic": "📏",
+      "text": "Prophet Shu'ayb, alayhis salaam, told his people: Weigh with a straight, fair scale.",
+      "src": "Surah ash-Shu'ara 26:182",
+      "ar": "وَزِنُوا بِالْقِسْطَاسِ الْمُسْتَقِيمِ"
+    },
+    {
+      "id": "w-2026-12-04-g16",
+      "kind": "Prophets",
+      "pic": "🔨",
+      "text": "Nobody has eaten better food than food earned by the work of their own hands. Prophet Dawud, alayhis salaam, used to eat from the work of his own hands.",
+      "src": "Sahih al-Bukhari 2072"
+    },
+    {
+      "id": "w-2026-12-04-g17",
+      "kind": "Prophets",
+      "pic": "🪚",
+      "text": "Prophet Zakariyya, alayhis salaam, was a carpenter. Honest work with our hands is something the Prophets did too.",
+      "src": "Sahih Muslim 2379"
+    },
+    {
+      "id": "w-2026-12-04-g18",
+      "kind": "Did you know?",
+      "pic": "📜",
+      "text": "Surah 83 is called al-Mutaffifin. It warns people who take full measure when they buy, but give less when they sell.",
+      "src": "Surah al-Mutaffifin 83:1-3",
+      "ar": "وَيْلٌ لِلْمُطَفِّفِينَ"
+    },
+    {
+      "id": "w-2026-12-04-g19",
+      "kind": "Did you know?",
+      "pic": "🌌",
+      "text": "Allah raised up the sky and set the balance. Then He tells us: keep the weight fair, and do not make the scale short.",
+      "src": "Surah ar-Rahman 55:7-9",
+      "ar": "وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ"
+    },
+    {
+      "id": "w-2026-12-04-g20",
+      "kind": "Did you know?",
+      "pic": "🏺",
+      "text": "On the Day of Judgement, Allah will set up fair scales, and nobody will be treated unfairly, not even a little.",
+      "src": "Surah al-Anbiya 21:47",
+      "ar": "وَنَضَعُ الْمَوَازِينَ الْقِسْطَ لِيَوْمِ الْقِيَامَةِ"
+    },
+    {
+      "id": "w-2026-12-04-g21",
+      "kind": "Did you know?",
+      "pic": "🏛️",
+      "text": "Before Abu Sufyan became Muslim, the king Heraclius asked him about the Prophet ﷺ. Even then, Abu Sufyan said nobody had ever accused him of lying, and that he did not break his promises.",
+      "src": "Sahih al-Bukhari 7, Sahih Muslim 1773"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which Prophet told his people to give full measure and weight?",
+      "o": [
+        "Prophet Shu'ayb",
+        "Prophet Nuh",
+        "Prophet Yunus"
+      ],
+      "why": "Shu'ayb said: O my people, give full measure and full weight, fairly (Surah Hud 11:85)."
+    },
+    {
+      "q": "Where did Prophet Shu'ayb say his success came from?",
+      "o": [
+        "Only from Allah",
+        "From his money",
+        "From his strong family"
+      ],
+      "why": "He said: My success is only from Allah (Surah Hud 11:88)."
+    },
+    {
+      "q": "Who does Surah al-Mutaffifin warn?",
+      "o": [
+        "People who give less when they sell",
+        "People who pray at night",
+        "People who share their food"
+      ],
+      "why": "It warns people who take full measure when they buy, but give less when they sell (Surah al-Mutaffifin 83:1-3)."
+    },
+    {
+      "q": "A seller has some wet food at the bottom of his pile. What should he do?",
+      "o": [
+        "Put it on top where people can see it",
+        "Hide it underneath",
+        "Sell it for a higher price"
+      ],
+      "why": "The Prophet ﷺ said the wet part should be on top where people can see it, and: Whoever cheats is not from me (Sahih Muslim 102)."
+    },
+    {
+      "q": "What happens when a buyer and seller are truthful and clear?",
+      "o": [
+        "Their sale is blessed",
+        "They lose their money",
+        "Nothing at all"
+      ],
+      "why": "Their sale is blessed. If they hide things and lie, the blessing is wiped away (Sahih al-Bukhari 2079)."
+    },
+    {
+      "q": "Which Prophet was a carpenter?",
+      "o": [
+        "Prophet Zakariyya",
+        "Prophet Sulayman",
+        "Prophet Lut"
+      ],
+      "why": "Prophet Zakariyya was a carpenter (Sahih Muslim 2379)."
+    },
+    {
+      "q": "Which Prophet used to eat from the work of his own hands?",
+      "o": [
+        "Prophet Dawud",
+        "Prophet Yusuf",
+        "Prophet Ibrahim"
+      ],
+      "why": "Prophet Dawud used to eat from the work of his own hands (Sahih al-Bukhari 2072)."
+    },
+    {
+      "q": "What will being unfair become on the Day of Judgement?",
+      "o": [
+        "Darkness",
+        "Light",
+        "Gold"
+      ],
+      "why": "Being unfair will be darkness on the Day of Judgement (Sahih al-Bukhari 2447)."
+    },
+    {
+      "q": "What will Allah set up on the Day of Judgement?",
+      "o": [
+        "Fair scales",
+        "Tall pillars",
+        "Big ships"
+      ],
+      "why": "Allah says: We will set up the fair scales for the Day of Judgement (Surah al-Anbiya 21:47)."
+    },
+    {
+      "q": "Who does Allah love?",
+      "o": [
+        "People who are fair",
+        "People who cheat",
+        "People who boast"
+      ],
+      "why": "Allah loves the people who are fair (Surah al-Hujurat 49:9)."
+    }
+  ]
+}
