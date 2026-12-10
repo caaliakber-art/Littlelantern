@@ -1,0 +1,604 @@
+{
+ "id": "w-2026-12-11",
+ "title": "Week of 11 December 2026",
+ "notes": "New: the story of Prophet Harun, alayhis salaam (the next Prophet in order without a story), 21 gems on brothers and sisters, helping each other, gentleness and staying together, and 10 Jumu'ah quiz questions. Sources: the Qur'an (Maryam 19:53; Ta-Ha 20:29-30, 20:47, 20:90, 20:94; al-Qasas 28:34-35; al-A'raf 7:142, 7:148, 7:151; as-Saffat 37:120) and Sahih al-Bukhari and Sahih Muslim. abdurrahman.org's children's page could not be opened in this run, and its Stories of the Prophets section has no Harun material (only a lecture on Musa), so the story is written from the Qur'an. Every ayah's Arabic was checked by script against the Tanzil simple mushaf text, and every hadith number was opened on sunnah.com (Muslim 2594 on tohed.com, as sunnah.com did not load). Please read carefully: slides 7 to 9 tell the golden calf trial. The calf is never drawn. Slide 9 keeps 7:150 and 20:94 gentle: it says Musa came back angry and sad and took hold of his brother's head, and leaves out the beard and the tablets being thrown down. Slide 5 shows Egypt with pillars and a river, as in the Musa chapters. Musa chapter 3 already covers Harun being made a helper (20:44, 20:46), so this story uses different ayat (28:34-35, 20:29-30). Gem 17 (Ali and Harun) is the well-known hadith in both Sahihs. Gem 21 explains why Maryam is called 'sister of Harun' (19:28) from Sahih Muslim 2135; drop it if you think it is too much for the children. Gem 18's count of 20 was made by counting the name in the Tanzil text.",
+ "stories": [
+  {
+   "id": "st-harun",
+   "pid": "harun",
+   "title": "Prophet Harun, the helping brother",
+   "ar": "هَارُون عَلَيْهِ السَّلَام",
+   "sub": "Help each other, speak up for the truth, and answer calmly",
+   "slides": [
+    {
+     "sc": {
+      "label": "A starry night sky over a tall mountain",
+      "sky": [
+       "#0E1A2E",
+       "#1E3150"
+      ],
+      "stars": true,
+      "moon": true,
+      "peak": "#5A4A6A",
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "Prophet Musa, alayhis salaam, had a brother called Harun, alayhis salaam. Allah made Harun a Prophet too, as a gift of His mercy.",
+     "ay": {
+      "ar": "وَوَهَبْنَا لَهُ مِن رَّحْمَتِنَا أَخَاهُ هَارُونَ نَبِيًّا",
+      "en": "And We gave him, out of Our mercy, his brother Harun as a Prophet.",
+      "ref": "Surah Maryam 19:53"
+     }
+    },
+    {
+     "sc": {
+      "label": "Mountains under a calm morning sky",
+      "sky": [
+       "#F7C9A8",
+       "#FDEBD9"
+      ],
+      "sun": [
+       320,
+       70,
+       22
+      ],
+      "mountains": {
+       "c": "#B9876A",
+       "d": "#946649"
+      },
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "Allah gave Musa, alayhis salaam, a very big job: to go to the proud king Fir'awn. Musa asked Allah for a helper from his own family:",
+     "ay": {
+      "ar": "وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي هَارُونَ أَخِي",
+      "en": "And give me a helper from my family: Harun, my brother.",
+      "ref": "Surah Ta-Ha 20:29-30"
+     }
+    },
+    {
+     "sc": {
+      "label": "An open book glowing softly in the evening",
+      "sky": [
+       "#E9A97A",
+       "#F8D9BC"
+      ],
+      "glow": [
+       200,
+       150
+      ],
+      "book": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "Musa, alayhis salaam, knew that his brother was very good at speaking. He said:",
+     "ay": {
+      "ar": "وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي لِسَانًا",
+      "en": "And my brother Harun speaks more clearly than me.",
+      "ref": "Surah al-Qasas 28:34"
+     }
+    },
+    {
+     "sc": {
+      "label": "Two palm trees standing side by side in the sunshine",
+      "sky": [
+       "#9FD0EE",
+       "#E6F4FB"
+      ],
+      "sun": [
+       80,
+       55,
+       20
+      ],
+      "palms": [
+       [
+        170,
+        1
+       ],
+       [
+        230,
+        0.95
+       ]
+      ],
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Allah said yes! He told Musa, alayhis salaam, that his brother would make him strong.",
+     "ay": {
+      "ar": "سَنَشُدُّ عَضُدَكَ بِأَخِيكَ",
+      "en": "We will make you strong with your brother.",
+      "ref": "Surah al-Qasas 28:35"
+     }
+    },
+    {
+     "sc": {
+      "label": "A row of tall stone pillars under a bright sky",
+      "sky": [
+       "#FCE3B0",
+       "#FFF4DC"
+      ],
+      "sun": [
+       330,
+       60,
+       22
+      ],
+      "pillars": {},
+      "river": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "So the two brothers went to Fir'awn together. They spoke the truth and said:",
+     "ay": {
+      "ar": "إِنَّا رَسُولَا رَبِّكَ",
+      "en": "We are both messengers of your Lord.",
+      "ref": "Surah Ta-Ha 20:47"
+     }
+    },
+    {
+     "sc": {
+      "label": "A high mountain under the night sky with a soft glow",
+      "sky": [
+       "#1E2A4A",
+       "#3D4E7A"
+      ],
+      "stars": true,
+      "fullmoon": [
+       310,
+       60,
+       20
+      ],
+      "peak": "#4E5A7A",
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "After Allah saved them from Fir'awn, Musa, alayhis salaam, went away for forty nights to meet his Lord. Before he left, he put Harun in charge and said:",
+     "ay": {
+      "ar": "اخْلُفْنِي فِي قَوْمِي وَأَصْلِحْ",
+      "en": "Take my place among my people, and keep things good.",
+      "ref": "Surah al-A'raf 7:142"
+     }
+    },
+    {
+     "sc": {
+      "label": "Dark grey clouds over a quiet town",
+      "sky": [
+       "#5E6472",
+       "#A3A9B5"
+      ],
+      "cloud": [
+       120,
+       45,
+       1.1,
+       "#8C93A3"
+      ],
+      "town": {},
+      "dunes": [
+       "#B9A78E",
+       "#A8957B",
+       "#97836A"
+      ]
+     },
+     "text": "While Musa, alayhis salaam, was away, some of the people did a very wrong thing. They made a statue of a calf from their gold jewellery, and they began to worship it. But a statue cannot speak to anyone or guide anyone. (Surah al-A'raf 7:148)"
+    },
+    {
+     "sc": {
+      "label": "A single lantern shining in the dark",
+      "sky": [
+       "#2A2F45",
+       "#4A4F68"
+      ],
+      "lantern": [
+       200,
+       120
+      ],
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ],
+      "dark": true
+     },
+     "text": "Harun, alayhis salaam, was brave. He stood up and warned them:",
+     "ay": {
+      "ar": "يَا قَوْمِ إِنَّمَا فُتِنتُم بِهِ وَإِنَّ رَبَّكُمُ الرَّحْمَٰنُ فَاتَّبِعُونِي وَأَطِيعُوا أَمْرِي",
+      "en": "O my people, this is only a test for you. Your Lord is the Most Merciful, so follow me and obey me.",
+      "ref": "Surah Ta-Ha 20:90"
+     }
+    },
+    {
+     "sc": {
+      "label": "Wind blowing across sand hills under a stormy sky",
+      "sky": [
+       "#4A5163",
+       "#8A90A0"
+      ],
+      "wind": true,
+      "dunes": [
+       "#9C8A74",
+       "#8B7963",
+       "#7A6852"
+      ]
+     },
+     "text": "But they would not listen. They said they would not stop until Musa came back. When Musa, alayhis salaam, came back, he was angry and sad. He took hold of his brother's head and asked why he had not stopped them. Harun, alayhis salaam, answered calmly, calling him: O son of my mother. He said:",
+     "ay": {
+      "ar": "إِنِّي خَشِيتُ أَن تَقُولَ فَرَّقْتَ بَيْنَ بَنِي إِسْرَائِيلَ",
+      "en": "I was afraid you would say: You split up the Children of Israel.",
+      "ref": "Surah Ta-Ha 20:94"
+     }
+    },
+    {
+     "sc": {
+      "label": "A peaceful oasis with palm trees and water at dawn",
+      "sky": [
+       "#F7C9A8",
+       "#FDEBD9"
+      ],
+      "sun": [
+       80,
+       150,
+       22
+      ],
+      "palms": [
+       [
+        120,
+        1
+       ],
+       [
+        290,
+        0.85
+       ],
+       [
+        330,
+        1.05
+       ]
+      ],
+      "water": true,
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Musa, alayhis salaam, understood. His anger went away, and he made a beautiful dua for himself and his brother. We can say it too:",
+     "ay": {
+      "ar": "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+      "en": "My Lord, forgive me and my brother, and enter us into Your mercy. You are the Most Merciful of all who show mercy.",
+      "ref": "Surah al-A'raf 7:151"
+     }
+    },
+    {
+     "sc": {
+      "sky": [
+       "#1E2A4A",
+       "#3D4E7A"
+      ],
+      "stars": true,
+      "lantern": [
+       90,
+       104
+      ],
+      "book": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ],
+      "label": "What do we learn? A lantern and an open book under the stars"
+     },
+     "text": "What do we learn? Brothers and sisters are a gift from Allah, so help each other. Speak up for what is right, like Harun, alayhis salaam, did. When someone is upset with you, answer calmly. And make dua for your family. Allah sends His peace on Musa and Harun, alayhimas salaam:",
+     "ay": {
+      "ar": "سَلَامٌ عَلَىٰ مُوسَىٰ وَهَارُونَ",
+      "en": "Peace be upon Musa and Harun.",
+      "ref": "Surah as-Saffat 37:120"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Who was Prophet Harun's brother?",
+     "o": [
+      "Prophet Musa",
+      "Prophet Nuh",
+      "Prophet Yunus"
+     ],
+     "why": "Musa asked Allah: give me a helper from my family, Harun, my brother (Surah Ta-Ha 20:29-30)."
+    },
+    {
+     "q": "What was Harun very good at?",
+     "o": [
+      "Speaking clearly",
+      "Building ships",
+      "Looking after camels"
+     ],
+     "why": "Musa said: My brother Harun speaks more clearly than me (Surah al-Qasas 28:34)."
+    },
+    {
+     "q": "Who was in charge while Musa was away for forty nights?",
+     "o": [
+      "Harun",
+      "Fir'awn",
+      "Nobody"
+     ],
+     "why": "Musa said to Harun: Take my place among my people (Surah al-A'raf 7:142)."
+    },
+    {
+     "q": "What dua did Musa make for himself and his brother?",
+     "o": [
+      "Rabbighfir li wa li akhi",
+      "Rabbi zidni 'ilma",
+      "Rabbana atina fid-dunya hasanah"
+     ],
+     "why": "He said: My Lord, forgive me and my brother, and enter us into Your mercy (Surah al-A'raf 7:151)."
+    }
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "id": "w-2026-12-11-g1",
+   "kind": "Ayah",
+   "pic": "🌱",
+   "text": "Help one another in doing good and in being mindful of Allah.",
+   "src": "Surah al-Ma'idah 5:2",
+   "ar": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَىٰ"
+  },
+  {
+   "id": "w-2026-12-11-g2",
+   "kind": "Ayah",
+   "pic": "🧶",
+   "text": "Hold on to the rope of Allah all together, and do not split apart.",
+   "src": "Surah Al 'Imran 3:103",
+   "ar": "وَاعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلَا تَفَرَّقُوا"
+  },
+  {
+   "id": "w-2026-12-11-g3",
+   "kind": "Ayah",
+   "pic": "💬",
+   "text": "Allah tells His servants to say the best words, because Shaytan tries to make trouble between people.",
+   "src": "Surah al-Isra 17:53",
+   "ar": "وَقُل لِّعِبَادِي يَقُولُوا الَّتِي هِيَ أَحْسَنُ"
+  },
+  {
+   "id": "w-2026-12-11-g4",
+   "kind": "Ayah",
+   "pic": "🌙",
+   "text": "A dua from the Qur'an: Our Lord, forgive us and our brothers who believed before us.",
+   "src": "Surah al-Hashr 59:10",
+   "ar": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا"
+  },
+  {
+   "id": "w-2026-12-11-g5",
+   "kind": "Ayah",
+   "pic": "🌷",
+   "text": "When someone is unkind, answer with something better. Then even someone who was against you can become like a close friend.",
+   "src": "Surah Fussilat 41:34",
+   "ar": "ادْفَعْ بِالَّتِي هِيَ أَحْسَنُ"
+  },
+  {
+   "id": "w-2026-12-11-g6",
+   "kind": "Ayah",
+   "pic": "🕯️",
+   "text": "Invite people to the way of your Lord with wisdom and kind, good advice.",
+   "src": "Surah an-Nahl 16:125",
+   "ar": "ادْعُ إِلَىٰ سَبِيلِ رَبِّكَ بِالْحِكْمَةِ وَالْمَوْعِظَةِ الْحَسَنَةِ"
+  },
+  {
+   "id": "w-2026-12-11-g7",
+   "kind": "Hadith",
+   "pic": "💞",
+   "text": "The Prophet ﷺ said the believers, in their love and mercy for each other, are like one body. When one part hurts, the whole body feels it.",
+   "src": "Sahih al-Bukhari 6011, Sahih Muslim 2586"
+  },
+  {
+   "id": "w-2026-12-11-g8",
+   "kind": "Hadith",
+   "pic": "🌸",
+   "text": "The Prophet ﷺ said: Gentleness is not in anything except that it makes it beautiful.",
+   "src": "Sahih Muslim 2594",
+   "ar": "إِنَّ الرِّفْقَ لَا يَكُونُ فِي شَيْءٍ إِلَّا زَانَهُ"
+  },
+  {
+   "id": "w-2026-12-11-g9",
+   "kind": "Hadith",
+   "pic": "🛡️",
+   "text": "The Prophet ﷺ said: Help your brother, whether he is doing wrong or being wronged. The companions asked how to help the one doing wrong. He said: by stopping him.",
+   "src": "Sahih al-Bukhari 2444",
+   "ar": "انْصُرْ أَخَاكَ ظَالِمًا أَوْ مَظْلُومًا"
+  },
+  {
+   "id": "w-2026-12-11-g10",
+   "kind": "Hadith",
+   "pic": "🏡",
+   "text": "The Prophet ﷺ said: Whoever would like his provision to be made more and his life to be blessed should keep good ties with his relatives.",
+   "src": "Sahih al-Bukhari 5986, Sahih Muslim 2557"
+  },
+  {
+   "id": "w-2026-12-11-g11",
+   "kind": "Hadith",
+   "pic": "🕊️",
+   "text": "The Prophet ﷺ said a Muslim must not stay cross with his brother for more than three nights. The better of the two is the one who says salaam first.",
+   "src": "Sahih al-Bukhari 6077, Sahih Muslim 2560"
+  },
+  {
+   "id": "w-2026-12-11-g12",
+   "kind": "Hadith",
+   "pic": "👑",
+   "text": "The Prophet ﷺ said: Whoever forgives others, Allah only makes him more honoured.",
+   "src": "Sahih Muslim 2588"
+  },
+  {
+   "id": "w-2026-12-11-g13",
+   "kind": "Hadith",
+   "pic": "🌳",
+   "text": "On the Day of Judgement, Allah will say: Where are those who loved each other for My sake? Today I will shade them in My shade, on a day when there is no shade but Mine.",
+   "src": "Sahih Muslim 2566"
+  },
+  {
+   "id": "w-2026-12-11-g14",
+   "kind": "Prophets",
+   "pic": "📖",
+   "text": "Allah gave Musa and Harun, alayhimas salaam, the Criterion, a light and a reminder for those who fear Allah.",
+   "src": "Surah al-Anbiya 21:48"
+  },
+  {
+   "id": "w-2026-12-11-g15",
+   "kind": "Prophets",
+   "pic": "🕌",
+   "text": "Allah told Musa and his brother Harun to make their homes places of prayer, to pray properly, and to give good news to the believers.",
+   "src": "Surah Yunus 10:87"
+  },
+  {
+   "id": "w-2026-12-11-g16",
+   "kind": "Prophets",
+   "pic": "🧭",
+   "text": "Allah gave Musa and Harun the clear Book, and He guided them both on the straight path.",
+   "src": "Surah as-Saffat 37:117-118",
+   "ar": "وَهَدَيْنَاهُمَا الصِّرَاطَ الْمُسْتَقِيمَ"
+  },
+  {
+   "id": "w-2026-12-11-g17",
+   "kind": "Prophets",
+   "pic": "⭐",
+   "text": "The Prophet ﷺ said to 'Ali: Are you not pleased to be to me like Harun was to Musa? Except that there is no Prophet after me.",
+   "src": "Sahih al-Bukhari 3706, Sahih Muslim 2404"
+  },
+  {
+   "id": "w-2026-12-11-g18",
+   "kind": "Did you know?",
+   "pic": "🔢",
+   "text": "The name of Prophet Harun, alayhis salaam, comes 20 times in the Qur'an.",
+   "src": "The Qur'an, for example Surah Maryam 19:53 and Surah Ta-Ha 20:90"
+  },
+  {
+   "id": "w-2026-12-11-g19",
+   "kind": "Did you know?",
+   "pic": "🧱",
+   "text": "Allah calls Harun Musa's wazir, which means his helper who shares the heavy load.",
+   "src": "Surah al-Furqan 25:35"
+  },
+  {
+   "id": "w-2026-12-11-g20",
+   "kind": "Did you know?",
+   "pic": "📜",
+   "text": "Musa also told Allah that his chest felt tight and his tongue was not free, so he asked Allah to send for Harun to help.",
+   "src": "Surah ash-Shu'ara 26:13"
+  },
+  {
+   "id": "w-2026-12-11-g21",
+   "kind": "Did you know?",
+   "pic": "📛",
+   "text": "The Qur'an calls Maryam 'sister of Harun'. The Prophet ﷺ explained that people used to name their children after the Prophets and good people who came before them.",
+   "src": "Sahih Muslim 2135"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which Prophet was the brother and helper of Prophet Musa?",
+   "o": [
+    "Prophet Harun",
+    "Prophet Ibrahim",
+    "Prophet Sulayman"
+   ],
+   "why": "Allah gave Musa his brother Harun as a Prophet (Surah Maryam 19:53)."
+  },
+  {
+   "q": "What did Harun tell the people when they worshipped the calf?",
+   "o": [
+    "Your Lord is the Most Merciful, so follow me",
+    "Wait for the king",
+    "Build a bigger statue"
+   ],
+   "why": "Harun warned them: this is only a test, your Lord is the Most Merciful (Surah Ta-Ha 20:90)."
+  },
+  {
+   "q": "How did Harun answer when his brother was upset?",
+   "o": [
+    "Calmly, saying: O son of my mother",
+    "By shouting back",
+    "By running away"
+   ],
+   "why": "He spoke gently and explained himself (Surah Ta-Ha 20:94)."
+  },
+  {
+   "q": "Why did Harun not want the people to split up?",
+   "o": [
+    "He wanted to keep them together until Musa came back",
+    "He was too tired",
+    "He did not care"
+   ],
+   "why": "He said: I was afraid you would say, you split up the Children of Israel (Surah Ta-Ha 20:94)."
+  },
+  {
+   "q": "How long was Musa away to meet his Lord?",
+   "o": [
+    "Forty nights",
+    "Three days",
+    "One year"
+   ],
+   "why": "Allah completed the meeting time as forty nights (Surah al-A'raf 7:142)."
+  },
+  {
+   "q": "The Prophet ﷺ said the believers are like one what?",
+   "o": [
+    "One body",
+    "One house",
+    "One tree"
+   ],
+   "why": "When one part hurts, the whole body feels it (Sahih al-Bukhari 6011, Sahih Muslim 2586)."
+  },
+  {
+   "q": "Who is better when two people are cross with each other?",
+   "o": [
+    "The one who says salaam first",
+    "The one who waits longest",
+    "The one who walks away"
+   ],
+   "why": "The Prophet ﷺ said the better one is the one who greets first (Sahih al-Bukhari 6077, Sahih Muslim 2560)."
+  },
+  {
+   "q": "What does gentleness do to everything it is in?",
+   "o": [
+    "It makes it beautiful",
+    "It makes it weak",
+    "It makes it slow"
+   ],
+   "why": "Gentleness is not in anything except that it makes it beautiful (Sahih Muslim 2594)."
+  },
+  {
+   "q": "What does the word 'wazir' mean?",
+   "o": [
+    "A helper",
+    "A king",
+    "A traveller"
+   ],
+   "why": "Allah made Harun Musa's wazir, his helper (Surah al-Furqan 25:35)."
+  },
+  {
+   "q": "What happens to someone who forgives others?",
+   "o": [
+    "Allah makes him more honoured",
+    "He loses his friends",
+    "Nothing at all"
+   ],
+   "why": "The Prophet ﷺ said: Whoever forgives, Allah only increases him in honour (Sahih Muslim 2588)."
+  }
+ ]
+}
