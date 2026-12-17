@@ -1,0 +1,584 @@
+{
+ "id": "w-2026-12-18",
+ "title": "Week of 18 December 2026",
+ "notes": "New: the story of Prophet Dhul-Kifl, alayhis salaam (the next Prophet in order without a story), 21 gems on patience, steady good deeds and being among the righteous, and 10 Jumu'ah quiz questions. Sources: the Qur'an (al-Anbiya 21:85-86; Sad 38:1, 38:48-49; al-Isra 17:36; Al 'Imran 3:146; al-Baqarah 2:45, 2:124; an-Nahl 16:96; ar-Ra'd 13:24; ash-Shura 42:43; al-Kahf 18:28; al-'Ankabut 29:9; al-Insan 76:12; al-Ma'arij 70:5; al-An'am 6:34) and Sahih al-Bukhari (39, 3405, 3559, 4837, 5645, 6099, 6412, 6487) and Sahih Muslim (2664, 2706, 2820). abdurrahman.org could not be opened in this run, so the story is written from the Qur'an alone. Every ayah's Arabic was checked by script against the Uthmani mushaf text, and every hadith number was opened on sunnah.com (Bukhari 4837 and Muslim 2820 on hadithunlocked.com). Please read carefully: the Qur'an tells us very little about Dhul-Kifl (only 21:85-86 and 38:48), and no story about him is in Bukhari or Muslim, so this story does not tell events from his life. It teaches what Allah said about him (patient, righteous, among the best) and why we do not make up details (17:36, slide 6). Slides 3 and 9 explain patience in simple words without quoting a source. Some scholars held that Dhul-Kifl was a righteous man and not a Prophet; the app lists him among the Prophets, so the story follows that, but you may want to mention the difference of opinion. Patience was already well covered in the app, so the gems use only references not used before; Muslim 1062 and other parallel numbers were left off where not checked.",
+ "stories": [
+  {
+   "id": "st-dhulkifl",
+   "pid": "dhulkifl",
+   "title": "Prophet Dhul-Kifl, the patient one",
+   "ar": "ذُو الْكِفْل عَلَيْهِ السَّلَام",
+   "sub": "Be patient, keep doing good, and only say what you know",
+   "slides": [
+    {
+     "sc": {
+      "label": "A night sky full of stars over sand hills, with an open book glowing softly",
+      "sky": [
+       "#0E1A2E",
+       "#1E3150"
+      ],
+      "stars": true,
+      "moon": true,
+      "glow": [
+       200,
+       150
+      ],
+      "book": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "In the Qur'an, Allah tells us about many Prophets. Some of their stories are long. Some are very short. Today we meet a Prophet with a short story: Dhul-Kifl, alayhis salaam."
+    },
+    {
+     "sc": {
+      "label": "Three palm trees standing together under a calm blue sky",
+      "sky": [
+       "#9FD0EE",
+       "#E6F4FB"
+      ],
+      "sun": [
+       330,
+       55,
+       20
+      ],
+      "palms": [
+       [
+        130,
+        1
+       ],
+       [
+        200,
+        0.9
+       ],
+       [
+        270,
+        1.05
+       ]
+      ],
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Allah names him in Surah al-Anbiya, which means The Prophets. He names three Prophets together, Isma'il, Idris and Dhul-Kifl, alayhimus salaam, and tells us something special about all of them:",
+     "ay": {
+      "ar": "وَإِسْمَاعِيلَ وَإِدْرِيسَ وَذَا الْكِفْلِ ۖ كُلٌّ مِّنَ الصَّابِرِينَ",
+      "en": "And Isma'il, Idris and Dhul-Kifl: all of them were among the patient.",
+      "ref": "Surah al-Anbiya 21:85"
+     }
+    },
+    {
+     "sc": {
+      "label": "One tall mountain standing firm while the wind blows",
+      "sky": [
+       "#8FA6BF",
+       "#D5E0EA"
+      ],
+      "wind": true,
+      "peak": "#7A6A8A",
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "What does patient mean? It means staying calm and carrying on doing good, even when things are hard. A patient person does not give up, and does not stop obeying Allah. Like a mountain in the wind, they stay firm."
+    },
+    {
+     "sc": {
+      "label": "A peaceful garden with two trees and flowers at sunrise",
+      "sky": [
+       "#F7C9A8",
+       "#FDEBD9"
+      ],
+      "sun": [
+       80,
+       150,
+       22
+      ],
+      "garden": true,
+      "flowers": true,
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Then Allah tells us how He rewarded them:",
+     "ay": {
+      "ar": "وَأَدْخَلْنَاهُمْ فِي رَحْمَتِنَا ۖ إِنَّهُم مِّنَ الصَّالِحِينَ",
+      "en": "And We entered them into Our mercy. They were among the righteous.",
+      "ref": "Surah al-Anbiya 21:86"
+     }
+    },
+    {
+     "sc": {
+      "label": "A bright star shining over quiet sand hills at dusk",
+      "sky": [
+       "#2C3A63",
+       "#7C6A9A"
+      ],
+      "bigstar": [
+       200,
+       60
+      ],
+      "stars": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "Allah names Dhul-Kifl, alayhis salaam, one more time, in Surah Sad. This time He says they are among the very best:",
+     "ay": {
+      "ar": "وَاذْكُرْ إِسْمَاعِيلَ وَالْيَسَعَ وَذَا الْكِفْلِ ۖ وَكُلٌّ مِّنَ الْأَخْيَارِ",
+      "en": "And remember Isma'il, Al-Yasa' and Dhul-Kifl. All of them are among the best.",
+      "ref": "Surah Sad 38:48"
+     }
+    },
+    {
+     "sc": {
+      "label": "A glowing lantern beside an open book at night",
+      "sky": [
+       "#1E2A4A",
+       "#3D4E7A"
+      ],
+      "stars": true,
+      "lantern": [
+       150,
+       118
+      ],
+      "book": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "That is all Allah tells us about him. And that is okay! We believe everything Allah tells us. We do not make up stories about things we do not know. Allah says:",
+     "ay": {
+      "ar": "وَلَا تَقْفُ مَا لَيْسَ لَكَ بِهِ عِلْمٌ",
+      "en": "Do not follow what you have no knowledge of.",
+      "ref": "Surah al-Isra 17:36"
+     }
+    },
+    {
+     "sc": {
+      "label": "A calm oasis with palm trees and spring water in the morning",
+      "sky": [
+       "#FCE3B0",
+       "#FFF4DC"
+      ],
+      "sun": [
+       320,
+       60,
+       22
+      ],
+      "palms": [
+       [
+        110,
+        1
+       ],
+       [
+        300,
+        0.9
+       ]
+      ],
+      "water": true,
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Right after naming them, Allah says this is a reminder for us, and a good ending waits for those who are mindful of Him:",
+     "ay": {
+      "ar": "هَٰذَا ذِكْرٌ ۚ وَإِنَّ لِلْمُتَّقِينَ لَحُسْنَ مَآبٍ",
+      "en": "This is a reminder. And for those mindful of Allah there is a good place to return to.",
+      "ref": "Surah Sad 38:49"
+     }
+    },
+    {
+     "sc": {
+      "label": "A bright sky with a white cloud over green hills",
+      "sky": [
+       "#9CC3DE",
+       "#E3F0F7"
+      ],
+      "cloud": [
+       300,
+       45,
+       1,
+       "#F4F7FA"
+      ],
+      "sun": [
+       90,
+       60,
+       20
+      ],
+      "dunes": [
+       "#C9D89A",
+       "#AFC97E",
+       "#97B868"
+      ]
+     },
+     "text": "Being patient is something Allah loves. When we are patient, we can be loved by Allah too:",
+     "ay": {
+      "ar": "وَاللَّهُ يُحِبُّ الصَّابِرِينَ",
+      "en": "And Allah loves the patient.",
+      "ref": "Surah Al 'Imran 3:146"
+     }
+    },
+    {
+     "sc": {
+      "label": "A small town with lit windows under the evening sky",
+      "sky": [
+       "#E9A97A",
+       "#F8D9BC"
+      ],
+      "town": {
+       "lit": true
+      },
+      "moon": [
+       330,
+       50,
+       14
+      ],
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "How can we be patient? Wait for your turn. Finish your work even when it is hard. Say kind words when you feel upset. And keep praying, because Allah tells us to ask for help with patience and prayer:",
+     "ay": {
+      "ar": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+      "en": "And seek help through patience and prayer.",
+      "ref": "Surah al-Baqarah 2:45"
+     }
+    },
+    {
+     "sc": {
+      "label": "What do we learn? A lantern and an open book under the stars",
+      "sky": [
+       "#1E2A4A",
+       "#3D4E7A"
+      ],
+      "stars": true,
+      "lantern": [
+       90,
+       104
+      ],
+      "book": true,
+      "dunes": [
+       "#B88A5A",
+       "#A67848",
+       "#946639"
+      ]
+     },
+     "text": "What do we learn? Dhul-Kifl, alayhis salaam, was patient, righteous and one of the best. Allah does not need to tell us a long story to show us how good someone was. Be patient, keep doing good, and only say what you know is true. Then, in sha Allah, we can be among the righteous too."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "What did Allah say about Dhul-Kifl, Isma'il and Idris?",
+     "o": [
+      "They were all patient",
+      "They were all kings",
+      "They all built ships"
+     ],
+     "why": "Allah says: all of them were among the patient (Surah al-Anbiya 21:85)."
+    },
+    {
+     "q": "In Surah Sad, Allah says Dhul-Kifl is among the...",
+     "o": [
+      "Best",
+      "Strongest",
+      "Richest"
+     ],
+     "why": "Allah says: all of them are among the best (Surah Sad 38:48)."
+    },
+    {
+     "q": "What does being patient mean?",
+     "o": [
+      "Staying calm and carrying on doing good",
+      "Giving up when it is hard",
+      "Shouting when you are upset"
+     ],
+     "why": "A patient person stays firm and keeps obeying Allah, even when things are hard."
+    },
+    {
+     "q": "Allah tells us only a little about Dhul-Kifl. What should we do?",
+     "o": [
+      "Believe what Allah tells us and not make things up",
+      "Make up our own story",
+      "Forget about him"
+     ],
+     "why": "Allah says: do not follow what you have no knowledge of (Surah al-Isra 17:36)."
+    }
+   ]
+  }
+ ],
+ "gems": [
+  {
+   "id": "w-2026-12-18-g1",
+   "kind": "Ayah",
+   "pic": "💎",
+   "text": "What you have will run out, but what is with Allah lasts forever. Allah will reward the patient for the best of what they did.",
+   "src": "Surah an-Nahl 16:96",
+   "ar": "مَا عِندَكُمْ يَنفَدُ وَمَا عِندَ اللَّهِ بَاقٍ"
+  },
+  {
+   "id": "w-2026-12-18-g2",
+   "kind": "Ayah",
+   "pic": "🏡",
+   "text": "In Jannah the angels will greet the believers: Peace be upon you, because you were patient. What a wonderful home!",
+   "src": "Surah ar-Ra'd 13:24",
+   "ar": "سَلَامٌ عَلَيْكُم بِمَا صَبَرْتُمْ ۚ فَنِعْمَ عُقْبَى الدَّارِ"
+  },
+  {
+   "id": "w-2026-12-18-g3",
+   "kind": "Ayah",
+   "pic": "🛡️",
+   "text": "Being patient and forgiving others is one of the strongest and bravest things a person can do.",
+   "src": "Surah ash-Shura 42:43",
+   "ar": "وَلَمَن صَبَرَ وَغَفَرَ إِنَّ ذَٰلِكَ لَمِنْ عَزْمِ الْأُمُورِ"
+  },
+  {
+   "id": "w-2026-12-18-g4",
+   "kind": "Ayah",
+   "pic": "🌅",
+   "text": "Stay close to good friends who remember Allah in the morning and the evening.",
+   "src": "Surah al-Kahf 18:28",
+   "ar": "وَاصْبِرْ نَفْسَكَ مَعَ الَّذِينَ يَدْعُونَ رَبَّهُم بِالْغَدَاةِ وَالْعَشِيِّ"
+  },
+  {
+   "id": "w-2026-12-18-g5",
+   "kind": "Ayah",
+   "pic": "🌳",
+   "text": "Those who believe and do good deeds, Allah will put them among the righteous.",
+   "src": "Surah al-'Ankabut 29:9",
+   "ar": "وَالَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَنُدْخِلَنَّهُمْ فِي الصَّالِحِينَ"
+  },
+  {
+   "id": "w-2026-12-18-g6",
+   "kind": "Ayah",
+   "pic": "🌺",
+   "text": "Because they were patient, Allah will reward the believers with a garden in Jannah and clothes of silk.",
+   "src": "Surah al-Insan 76:12",
+   "ar": "وَجَزَاهُم بِمَا صَبَرُوا جَنَّةً وَحَرِيرًا"
+  },
+  {
+   "id": "w-2026-12-18-g7",
+   "kind": "Hadith",
+   "pic": "⛰️",
+   "text": "The Prophet ﷺ said: A strong believer is better and more loved by Allah than a weak believer, and there is good in both. Work hard at what helps you, ask Allah for help, and do not give up.",
+   "src": "Sahih Muslim 2664",
+   "ar": "الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ"
+  },
+  {
+   "id": "w-2026-12-18-g8",
+   "kind": "Hadith",
+   "pic": "🌧️",
+   "text": "The Prophet ﷺ said: When Allah wants good for someone, He tests them. So a hard day can be a gift from Allah when we are patient.",
+   "src": "Sahih al-Bukhari 5645",
+   "ar": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُصِبْ مِنْهُ"
+  },
+  {
+   "id": "w-2026-12-18-g9",
+   "kind": "Hadith",
+   "pic": "🧭",
+   "text": "The Prophet ﷺ said: The religion is easy. Do your best, keep going steadily, and be happy with good news.",
+   "src": "Sahih al-Bukhari 39",
+   "ar": "إِنَّ الدِّينَ يُسْرٌ"
+  },
+  {
+   "id": "w-2026-12-18-g10",
+   "kind": "Hadith",
+   "pic": "⏳",
+   "text": "The Prophet ﷺ said: There are two blessings that many people waste: good health and free time. Use them for good!",
+   "src": "Sahih al-Bukhari 6412",
+   "ar": "نِعْمَتَانِ مَغْبُونٌ فِيهِمَا كَثِيرٌ مِنَ النَّاسِ، الصِّحَّةُ وَالْفَرَاغُ"
+  },
+  {
+   "id": "w-2026-12-18-g11",
+   "kind": "Hadith",
+   "pic": "⭐",
+   "text": "The Prophet ﷺ said: The best of you are those with the best manners.",
+   "src": "Sahih al-Bukhari 3559",
+   "ar": "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا"
+  },
+  {
+   "id": "w-2026-12-18-g12",
+   "kind": "Hadith",
+   "pic": "🕯️",
+   "text": "The Prophet ﷺ used to make this dua: O Allah, I seek Your protection from being unable and from being lazy.",
+   "src": "Sahih Muslim 2706",
+   "ar": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ"
+  },
+  {
+   "id": "w-2026-12-18-g13",
+   "kind": "Hadith",
+   "pic": "🌿",
+   "text": "The Prophet ﷺ said: Jannah is surrounded by things that feel hard to do. So when doing good feels hard, keep going, it leads to Jannah.",
+   "src": "Sahih al-Bukhari 6487"
+  },
+  {
+   "id": "w-2026-12-18-g14",
+   "kind": "Prophets",
+   "pic": "📜",
+   "text": "When someone said something unfair, the Prophet ﷺ said: May Allah have mercy on Musa. He was hurt with more than this, and he was patient.",
+   "src": "Sahih al-Bukhari 3405",
+   "ar": "يَرْحَمُ اللَّهُ مُوسَى قَدْ أُوذِيَ بِأَكْثَرَ مِنْ هَذَا فَصَبَرَ"
+  },
+  {
+   "id": "w-2026-12-18-g15",
+   "kind": "Prophets",
+   "pic": "🌙",
+   "text": "Allah told Prophet Muhammad ﷺ: Be patient, with a beautiful patience.",
+   "src": "Surah al-Ma'arij 70:5",
+   "ar": "فَاصْبِرْ صَبْرًا جَمِيلًا"
+  },
+  {
+   "id": "w-2026-12-18-g16",
+   "kind": "Prophets",
+   "pic": "🏔️",
+   "text": "Many Prophets before Muhammad ﷺ were called liars and were hurt, but they stayed patient until Allah's help came to them.",
+   "src": "Surah al-An'am 6:34",
+   "ar": "فَصَبَرُوا عَلَىٰ مَا كُذِّبُوا وَأُوذُوا حَتَّىٰ أَتَاهُمْ نَصْرُنَا"
+  },
+  {
+   "id": "w-2026-12-18-g17",
+   "kind": "Prophets",
+   "pic": "🔑",
+   "text": "Allah tested Prophet Ibrahim, alayhis salaam, with commands, and he completed them all. So Allah made him a leader for the people.",
+   "src": "Surah al-Baqarah 2:124",
+   "ar": "وَإِذِ ابْتَلَىٰ إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ"
+  },
+  {
+   "id": "w-2026-12-18-g18",
+   "kind": "Did you know?",
+   "pic": "📖",
+   "text": "Prophet Dhul-Kifl, alayhis salaam, is named twice in the Qur'an, and both times he is named together with Prophet Isma'il, alayhis salaam.",
+   "src": "Surah al-Anbiya 21:85, Surah Sad 38:48"
+  },
+  {
+   "id": "w-2026-12-18-g19",
+   "kind": "Did you know?",
+   "pic": "✨",
+   "text": "Surah Sad, where Dhul-Kifl, alayhis salaam, is named, begins with just one Arabic letter: Sad.",
+   "src": "Surah Sad 38:1",
+   "ar": "ص ۚ وَالْقُرْآنِ ذِي الذِّكْرِ"
+  },
+  {
+   "id": "w-2026-12-18-g20",
+   "kind": "Did you know?",
+   "pic": "🌍",
+   "text": "The Prophet ﷺ said nobody is more patient with hurtful words than Allah. Some people say untrue things about Him, yet He still gives them health and food.",
+   "src": "Sahih al-Bukhari 6099"
+  },
+  {
+   "id": "w-2026-12-18-g21",
+   "kind": "Did you know?",
+   "pic": "🕌",
+   "text": "The Prophet ﷺ prayed at night for so long that his feet became swollen. When asked why, he said: Should I not be a thankful servant?",
+   "src": "Sahih al-Bukhari 4837, Sahih Muslim 2820"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which two Surahs name Prophet Dhul-Kifl?",
+   "o": [
+    "Surah al-Anbiya and Surah Sad",
+    "Surah Yusuf and Surah Maryam",
+    "Surah al-Fatihah and Surah al-Ikhlas"
+   ],
+   "why": "He is named in Surah al-Anbiya 21:85 and Surah Sad 38:48."
+  },
+  {
+   "q": "Which good quality did Allah praise in Dhul-Kifl?",
+   "o": [
+    "Patience",
+    "Being rich",
+    "Being tall"
+   ],
+   "why": "Allah says: all of them were among the patient (Surah al-Anbiya 21:85)."
+  },
+  {
+   "q": "What does Allah say He did for Isma'il, Idris and Dhul-Kifl?",
+   "o": [
+    "Entered them into His mercy",
+    "Gave them a big palace",
+    "Made them kings"
+   ],
+   "why": "Allah says: We entered them into Our mercy. They were among the righteous (Surah al-Anbiya 21:86)."
+  },
+  {
+   "q": "What will the angels say to the people of Jannah?",
+   "o": [
+    "Peace be upon you, because you were patient",
+    "Go back home",
+    "Hurry up"
+   ],
+   "why": "Salamun 'alaykum bima sabartum (Surah ar-Ra'd 13:24)."
+  },
+  {
+   "q": "Which two blessings do many people waste?",
+   "o": [
+    "Good health and free time",
+    "Toys and sweets",
+    "Shoes and hats"
+   ],
+   "why": "The Prophet ﷺ said many people waste health and free time (Sahih al-Bukhari 6412)."
+  },
+  {
+   "q": "Who are the best of us, as the Prophet ﷺ said?",
+   "o": [
+    "Those with the best manners",
+    "Those with the most toys",
+    "Those who run fastest"
+   ],
+   "why": "The best of you are those with the best manners (Sahih al-Bukhari 3559)."
+  },
+  {
+   "q": "What did the Prophet ﷺ say when someone said something unfair?",
+   "o": [
+    "May Allah have mercy on Musa, he was patient",
+    "I will never forgive you",
+    "Nothing at all"
+   ],
+   "why": "He remembered how patient Musa was (Sahih al-Bukhari 3405)."
+  },
+  {
+   "q": "What does the Prophet's ﷺ dua ask Allah to protect us from?",
+   "o": [
+    "Being unable and being lazy",
+    "Being happy",
+    "Learning new things"
+   ],
+   "why": "Allahumma inni a'udhu bika minal 'ajzi wal-kasal (Sahih Muslim 2706)."
+  },
+  {
+   "q": "Allah tells us to ask for help with patience and...",
+   "o": [
+    "Prayer",
+    "Shouting",
+    "Sleeping"
+   ],
+   "why": "Seek help through patience and prayer (Surah al-Baqarah 2:45)."
+  },
+  {
+   "q": "Why did the Prophet ﷺ pray at night for so long?",
+   "o": [
+    "To be a thankful servant of Allah",
+    "Because he could not sleep",
+    "To win a prize"
+   ],
+   "why": "He said: Should I not be a thankful servant? (Sahih al-Bukhari 4837, Sahih Muslim 2820)."
+  }
+ ]
+}
